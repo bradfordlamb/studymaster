@@ -1,0 +1,37 @@
+/* Subject worlds: layered scenery, perspective and lighting, no external assets. */
+body{isolation:isolate;--world-sky:#121d37;--world-horizon:#273d5e;--world-grid:#6b9bd22a;background:radial-gradient(ellipse at 50% 0%,var(--world-horizon),var(--world-sky) 70%) fixed;}
+body[data-theme="science"]{--world-sky:#040b1f;--world-horizon:#144a69;--world-grid:#50dcca28;}
+body[data-theme="history"]{--world-sky:#201713;--world-horizon:#735137;--world-grid:#e2ae6233;}
+.world{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;perspective:650px;perspective-origin:50% 28%;opacity:.96;transition:opacity .18s;}
+.world .floor{position:absolute;left:-70%;width:240%;height:100%;top:60%;background:linear-gradient(var(--world-grid) 1px,transparent 1px),linear-gradient(90deg,var(--world-grid) 1px,transparent 1px);background-size:55px 55px;transform-origin:center top;transform:rotateX(65deg);mask-image:linear-gradient(transparent,#000 25%,#000 80%);filter:drop-shadow(0 0 8px var(--world-grid));}
+.space,.frontier{display:none;position:absolute;inset:0;}
+[data-theme="science"] .space,[data-theme="history"] .frontier{display:block;}
+.space{background-image:radial-gradient(1px 1px at 16% 18%,#fff 98%,transparent),radial-gradient(2px 2px at 78% 25%,#a5d6ff 98%,transparent),radial-gradient(1px 1px at 44% 75%,#fff 98%,transparent),radial-gradient(1px 1px at 82% 84%,#fff 98%,transparent);background-size:173px 193px,239px 211px,151px 267px,251px 157px;}
+.planet{position:absolute;right:-65px;top:12vh;width:clamp(170px,29vw,410px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 28% 20%,#bdf6ff 0%,#4499cc 19%,#265694 41%,#102c55 61%,#060d25 80%);box-shadow:inset -12px -18px 35px #0009,0 0 30px #62c9f16a,0 0 95px #4c8dff35;transform:translateZ(-80px);}
+.planet:after{content:"";position:absolute;inset:-14% -34%;border:14px solid #b7d8ee65;border-left-color:#5e8ec55c;border-radius:50%;transform:rotate(-22deg) rotateX(67deg);box-shadow:0 0 8px #8fcbff55;}
+.atom{position:absolute;width:170px;height:170px;left:3%;top:20%;transform-style:preserve-3d;transform:rotateX(-17deg) rotateY(20deg) translateZ(-30px);animation:atom-float 12s ease-in-out infinite alternate;}
+.atom i{position:absolute;inset:15px;border:2px solid #79eacb88;border-radius:50%;box-shadow:0 0 9px #58e7c066;transform:rotateY(66deg);}
+.atom i:nth-child(2){transform:rotateZ(60deg) rotateY(66deg)}.atom i:nth-child(3){transform:rotateZ(120deg) rotateY(66deg)}
+.atom i:before{content:"";position:absolute;left:50%;top:-6px;width:12px;height:12px;background:radial-gradient(circle at 25% 25%,#fff,#35e5df 50%,#12667c);border-radius:50%;box-shadow:0 0 13px #6ceeea;}
+.atom b{position:absolute;width:35px;height:35px;top:67px;left:67px;border-radius:50%;background:radial-gradient(circle at 30% 20%,#fff6b3,#e99a37 40%,#883322 85%);box-shadow:0 0 24px #ffb34166;}
+@keyframes atom-float{to{transform:rotateX(12deg) rotateY(65deg) translateY(25px) translateZ(-30px)}}
+.frontier{background:radial-gradient(circle at 74% 23%,#eaba7b44,transparent 23%),linear-gradient(transparent 32%,#9e70464a 63%,#291b15 90%);}
+.sunset{position:absolute;right:9%;top:14%;width:clamp(85px,15vw,180px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe8a5,#edb26d 65%,#b87044);box-shadow:0 0 75px #f4af594d;opacity:.8;}
+.ridge{position:absolute;left:-10%;width:120%;height:36%;bottom:27%;clip-path:polygon(0 72%,9% 53%,17% 61%,27% 26%,33% 46%,43% 15%,55% 59%,68% 38%,77% 53%,89% 18%,100% 49%,100% 100%,0 100%);background:linear-gradient(165deg,#b78654,#513a2c);transform:translateZ(-140px) scale(1.3);}
+.ridge.near{bottom:16%;height:29%;background:linear-gradient(165deg,#785239,#30221c);transform:translateZ(-60px) scale(1.15);opacity:.94;}
+.mission{position:absolute;left:2%;bottom:12%;width:clamp(150px,24vw,320px);height:140px;transform:rotateY(19deg) translateZ(10px);transform-style:preserve-3d;filter:drop-shadow(14px 15px 12px #0008);}
+.mission .wall{position:absolute;inset:43px 0 0;background:repeating-linear-gradient(0deg,#9b744a45 0 1px,transparent 1px 13px),linear-gradient(105deg,#b38b60,#745437);border:1px solid #b58b61;}
+.mission .gable{position:absolute;left:22%;width:56%;top:4px;height:80px;background:linear-gradient(100deg,#bd986c,#876142);clip-path:polygon(0 100%,0 49%,17% 49%,17% 31%,33% 31%,33% 13%,50% 0,67% 13%,67% 31%,83% 31%,83% 49%,100% 49%,100% 100%);}
+.mission .door{position:absolute;width:20%;height:56px;bottom:0;left:40%;border-radius:50% 50% 0 0;background:linear-gradient(90deg,#251b14,#503b29);box-shadow:inset 6px 0 5px #0007;}
+.mission .side{position:absolute;left:100%;top:43px;width:65px;height:97px;transform-origin:left;transform:rotateY(90deg);background:#4f3826;}
+.compass{position:absolute;right:3%;bottom:8%;width:130px;aspect-ratio:1;border:2px solid #d5b27e66;border-radius:50%;color:#f5d3a0;display:grid;place-items:center;font-size:76px;text-shadow:0 2px 4px #000;transform:rotateX(28deg) rotateZ(-18deg) translateZ(15px);opacity:.65;}
+header,main{position:relative}.card{background:#19243aef;backdrop-filter:blur(10px);}
+[data-theme="science"] .card:not(.correct):not(.wrong){background:#101e36ed;border-color:#3a8ba3;}
+[data-theme="history"] .card:not(.correct):not(.wrong){background:#30251ff0;border-color:#a47b51;}
+.subject-card[data-subject="science"]{background:radial-gradient(circle at 95% 0%,#28769d,#19243a 63%);border-color:#4ca0c1}
+.subject-card[data-subject="history"]{background:radial-gradient(circle at 95% 0%,#896540,#312b2c 65%);border-color:#b08a57}
+.explanation-box{margin:16px 0;padding:18px;border-radius:15px;background:#101c2d!important;color:#f4f6ff;border:2px solid #eac16b;text-align:left;font-size:16px;font-weight:400;line-height:1.6;box-shadow:0 8px 20px #0005;}
+.explanation-kicker{font-size:13px;font-weight:800;letter-spacing:.09em;color:#f9d875}.explanation-box h3{margin:14px 0 2px;font-size:18px}.explanation-box p{margin:8px 0;overflow-wrap:anywhere}.right-answer{color:#8ef0bf}.your-answer{color:#ffb1bd}
+body.game-good,body.game-bad{background:#176342!important}body.game-bad{background:#8e2035!important}body.game-good .world,body.game-bad .world{opacity:.08}body.game-good .game-stage{background:#176342!important}body.game-bad .game-stage{background:#8e2035!important}
+@media(max-width:600px){.planet{right:-72px;top:9vh}.atom{left:-55px;top:33%;scale:.7}.mission{left:-30px;bottom:8%}.compass{right:-25px;bottom:5%;scale:.65}.world{opacity:.8}.card{backdrop-filter:none}}
+@media(prefers-reduced-motion:reduce){.atom{animation:none}}
