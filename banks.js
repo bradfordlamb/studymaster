@@ -30,12 +30,13 @@ window.DEFAULT_BANKS = [
         "id": "science-3",
         "topic": "Matter",
         "source": "1",
-        "q": "What are two or more atoms bonded together called?",
+        "q": "What is a discrete group of two or more atoms bonded together called?",
         "a": "Molecule",
         "choices": [
           "Molecule",
           "Individual atom"
-        ]
+        ],
+        "explanation": "Molecules can contain identical or different elements. Ionic solids form lattices rather than discrete molecules."
       },
       {
         "id": "science-4",
@@ -79,7 +80,8 @@ window.DEFAULT_BANKS = [
         "choices": [
           "Ionic compound",
           "Element"
-        ]
+        ],
+        "explanation": "Solid NaCl is an ionic compound, represented by a formula unit. Some classroom worksheets loosely call it a molecule."
       },
       {
         "id": "science-8",
@@ -448,12 +450,13 @@ window.DEFAULT_BANKS = [
         "id": "science-41",
         "topic": "Force and motion",
         "source": "17",
-        "q": "A car moving right has 8000 N right, 6000 N left and equal vertical forces. What happens?",
-        "a": "Speeds up; net 2000 N right",
+        "q": "A race car moving left has 8000 N right, 6000 N left and equal vertical forces. What happens?",
+        "a": "Slows down; net 2000 N right",
         "choices": [
-          "Speeds up; net 2000 N right",
-          "Slows down; net 2000 N left"
-        ]
+          "Slows down; net 2000 N right",
+          "Speeds up; net 2000 N left"
+        ],
+        "explanation": "The review car appears to face left. Net force is 2000 N right, opposite its motion. If moving right instead, it would speed up."
       },
       {
         "id": "science-42",
@@ -503,12 +506,13 @@ window.DEFAULT_BANKS = [
         "id": "science-46",
         "topic": "Force and motion",
         "source": "20",
-        "q": "What is the net force in that example?",
+        "q": "An object has 3.5 N east and 2.8 N west. What is its net force?",
         "a": "0.7 N east",
         "choices": [
           "0.7 N east",
           "6.3 N west"
-        ]
+        ],
+        "explanation": "3.5 − 2.8 = 0.7 N east."
       },
       {
         "id": "science-47",
@@ -519,7 +523,8 @@ window.DEFAULT_BANKS = [
         "choices": [
           "Total distance ÷ total time",
           "Add all speeds regardless of time"
-        ]
+        ],
+        "explanation": "Total elapsed time includes any stops."
       },
       {
         "id": "science-48",
@@ -563,7 +568,8 @@ window.DEFAULT_BANKS = [
         "choices": [
           "420 km/h north",
           "420 mph north"
-        ]
+        ],
+        "explanation": "525 ÷ 1.25 = 420 km/h north, not miles per hour."
       },
       {
         "id": "science-52",
@@ -679,12 +685,13 @@ window.DEFAULT_BANKS = [
         "id": "science-62",
         "topic": "Speed and graphs",
         "source": "28",
-        "q": "A runner goes from 400 m to 800 m from minute 4 to 7. Approximate speed?",
+        "q": "A runner goes from 400 m to 800 m from minute 4 to minute 7. What is the approximate average speed?",
         "a": "133.3 m/min",
         "choices": [
           "133.3 m/min",
           "500 m/min"
-        ]
+        ],
+        "explanation": "(800 − 400) ÷ 3 = 133.3 m/min. These are explicit practice values; read the original graph approximately."
       },
       {
         "id": "science-63",
@@ -800,12 +807,13 @@ window.DEFAULT_BANKS = [
         "id": "science-73",
         "topic": "Solar system",
         "source": "Crossword",
-        "q": "What are the four outer planets broadly called?",
-        "a": "Giant planets, rich in gases and/or ices",
+        "q": "What material is common in the four outer planets?",
+        "a": "Gas, with substantial icy materials in Uranus and Neptune",
         "choices": [
-          "Giant planets, rich in gases and/or ices",
-          "Rocky terrestrial planets"
-        ]
+          "Gas, with substantial icy materials in Uranus and Neptune",
+          "Solid rock only"
+        ],
+        "explanation": "Jupiter and Saturn are gas giants; Uranus and Neptune are ice giants. The crossword expects gas."
       },
       {
         "id": "science-74",
@@ -932,23 +940,25 @@ window.DEFAULT_BANKS = [
         "id": "science-85",
         "topic": "Solar system",
         "source": "36",
-        "q": "Which planet is definitely within the Sun's habitable zone?",
+        "q": "Which planet is comfortably within the Sun's habitable zone and known to support life?",
         "a": "Earth",
         "choices": [
           "Earth",
           "Neptune"
-        ]
+        ],
+        "explanation": "Earth. Venus and Mars are near the boundaries depending on the model."
       },
       {
         "id": "science-86",
         "topic": "Solar system",
         "source": "37",
-        "q": "What makes Earth favorable to familiar life?",
-        "a": "Liquid water, suitable temperatures and protective atmosphere",
+        "q": "What makes Earth favorable to familiar complex life?",
+        "a": "Liquid water, suitable temperatures and a protective oxygen-containing atmosphere",
         "choices": [
-          "Liquid water, suitable temperatures and protective atmosphere",
+          "Liquid water, suitable temperatures and a protective oxygen-containing atmosphere",
           "Distance from the Sun alone"
-        ]
+        ],
+        "explanation": "Not every form of life needs oxygen; the school review emphasizes water, oxygen and atmosphere."
       },
       {
         "id": "science-87",
@@ -1053,12 +1063,85 @@ window.DEFAULT_BANKS = [
         "id": "science-96",
         "topic": "Plate tectonics",
         "source": "44",
-        "q": "What can form where oceanic plates converge?",
+        "q": "What can form where one oceanic plate subducts beneath another?",
         "a": "Trench and volcanic island arc",
         "choices": [
           "Trench and volcanic island arc",
           "Blizzard"
-        ]
+        ],
+        "explanation": "A trench and volcanic island arc."
+      },
+      {
+        "id": "science-97",
+        "topic": "Matter",
+        "source": "3",
+        "q": "How many atoms of each element are in C₃H₈?",
+        "a": "3 carbon, 8 hydrogen",
+        "choices": [
+          "3 carbon, 8 hydrogen",
+          "8 carbon, 3 hydrogen"
+        ],
+        "explanation": "A subscript counts the preceding element."
+      },
+      {
+        "id": "science-98",
+        "topic": "Matter",
+        "source": "4",
+        "q": "How many atoms are in Ca(ClO₃)₂?",
+        "a": "9",
+        "choices": [
+          "9",
+          "6"
+        ],
+        "explanation": "1 + 2 + 6 = 9."
+      },
+      {
+        "id": "science-99",
+        "topic": "Speed and graphs",
+        "source": "22–23",
+        "q": "How are speed and velocity alike?",
+        "a": "Both describe how fast an object moves",
+        "choices": [
+          "Both describe how fast an object moves",
+          "Both always specify direction"
+        ],
+        "explanation": "Only velocity includes direction."
+      },
+      {
+        "id": "science-100",
+        "topic": "Speed and graphs",
+        "source": "26",
+        "q": "Which part of the review distance-time graph is slow but moving?",
+        "a": "10–30 seconds",
+        "choices": [
+          "10–30 seconds",
+          "30–50 seconds"
+        ],
+        "explanation": "The graph rises gently from 10–30 s and is flat from 30–50 s."
+      },
+      {
+        "id": "science-101",
+        "topic": "Speed and graphs",
+        "source": "26",
+        "q": "Which interval on the review graph is fastest?",
+        "a": "50–60 seconds",
+        "choices": [
+          "50–60 seconds",
+          "30–50 seconds"
+        ],
+        "explanation": "The steepest rising segment is fastest."
+      },
+      {
+        "id": "science-102",
+        "topic": "Solar system",
+        "source": "36",
+        "q": "Which planets does NASA's broad school-level habitable-zone example include?",
+        "a": "Venus, Earth and Mars",
+        "choices": [
+          "Venus, Earth and Mars",
+          "Mercury, Jupiter and Saturn"
+        ],
+        "explanation": "Exact boundaries vary by model; Earth is comfortably inside. See NASA Heliophysics Big Idea 2.1."
       }
     ]
   },
@@ -1153,7 +1236,8 @@ window.DEFAULT_BANKS = [
         "choices": [
           "Harshly",
           "Always fairly"
-        ]
+        ],
+        "explanation": "The review's handwritten response indicates harsh treatment; the original classroom passage was not provided."
       },
       {
         "id": "history-9",
@@ -1274,7 +1358,8 @@ window.DEFAULT_BANKS = [
         "choices": [
           "Mexican federalists and the Constitution of 1824",
           "Centralist dictatorship"
-        ]
+        ],
+        "explanation": "In 1832 settlers backed Santa Anna, who was then supporting federalism, and opposed the centralist government."
       },
       {
         "id": "history-20",
@@ -1296,7 +1381,8 @@ window.DEFAULT_BANKS = [
         "choices": [
           "Arrest and imprisonment of Stephen F. Austin",
           "Mexico's independence from Spain"
-        ]
+        ],
+        "explanation": "Austin's imprisonment is the review's answer; the Texas Revolution had multiple causes."
       },
       {
         "id": "history-22",
@@ -1549,8 +1635,58 @@ window.DEFAULT_BANKS = [
         "choices": [
           "Treaties of Velasco",
           "Turtle Bayou Resolutions"
-        ]
+        ],
+        "explanation": "The treaties were signed in May 1836 after Santa Anna's capture. Mexico did not ratify them."
+      },
+      {
+        "id": "history-45",
+        "topic": "Road to Revolution",
+        "source": "15",
+        "q": "Whom did the Turtle Bayou settlers support in 1832 when he championed federalism?",
+        "a": "Santa Anna",
+        "choices": [
+          "Santa Anna",
+          "Anastasio Bustamante"
+        ],
+        "explanation": "Santa Anna later became a centralist."
+      },
+      {
+        "id": "history-46",
+        "topic": "Road to Revolution",
+        "source": "15",
+        "q": "What did the settlers oppose at Turtle Bayou?",
+        "a": "Centralist rule and Bradburn's actions",
+        "choices": [
+          "Centralist rule and Bradburn's actions",
+          "The Constitution of 1824"
+        ],
+        "explanation": "They defended federalism and criticized the authorities."
+      },
+      {
+        "id": "history-47",
+        "topic": "Independence",
+        "source": "28",
+        "q": "What did the declaration complain about regarding Austin?",
+        "a": "His imprisonment after presenting petitions",
+        "choices": [
+          "His imprisonment after presenting petitions",
+          "His election as US president"
+        ],
+        "explanation": "The declaration criticized his detention."
+      },
+      {
+        "id": "history-48",
+        "topic": "Independence",
+        "source": "28",
+        "q": "What did the declaration allege about Mexico's military actions?",
+        "a": "Invasion and threats to Texans' homes",
+        "choices": [
+          "Invasion and threats to Texans' homes",
+          "Complete withdrawal from Texas"
+        ],
+        "explanation": "This was among the delegates' stated grievances."
       }
     ]
   }
 ];
+window.BANK_REVIEW_PATCHES = [{"id":"science-3","q":"What are two or more atoms bonded together called?","a":"Molecule"},{"id":"science-7","q":"Classify solid NaCl.","a":"Ionic compound"},{"id":"science-41","q":"A car moving right has 8000 N right, 6000 N left and equal vertical forces. What happens?","a":"Speeds up; net 2000 N right"},{"id":"science-46","q":"What is the net force in that example?","a":"0.7 N east"},{"id":"science-47","q":"How do you calculate average speed?","a":"Total distance ÷ total time"},{"id":"science-51","q":"525 km north in 1.25 h gives what velocity?","a":"420 km/h north"},{"id":"science-62","q":"A runner goes from 400 m to 800 m from minute 4 to 7. Approximate speed?","a":"133.3 m/min"},{"id":"science-73","q":"What are the four outer planets broadly called?","a":"Giant planets, rich in gases and/or ices"},{"id":"science-85","q":"Which planet is definitely within the Sun's habitable zone?","a":"Earth"},{"id":"science-86","q":"What makes Earth favorable to familiar life?","a":"Liquid water, suitable temperatures and protective atmosphere"},{"id":"science-96","q":"What can form where oceanic plates converge?","a":"Trench and volcanic island arc"},{"id":"history-8","q":"How did friars describe Spanish soldiers' treatment of Native Americans at missions in the review?","a":"Harshly"},{"id":"history-19","q":"Which side did Texans support in the Turtle Bayou Resolutions?","a":"Mexican federalists and the Constitution of 1824"},{"id":"history-21","q":"What event was described in the review as the final straw for many Texans?","a":"Arrest and imprisonment of Stephen F. Austin"},{"id":"history-44","q":"What agreements did Santa Anna sign after his defeat?","a":"Treaties of Velasco"}];
