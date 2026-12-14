@@ -15,7 +15,8 @@ window.DEFAULT_BANKS = [
           "Compound",
           "A radioactive banana",
           "Mixture"
-        ]
+        ],
+        "explanation": "An element contains atoms of only one kind. A compound contains different elements chemically joined."
       },
       {
         "id": "science-2",
@@ -28,7 +29,8 @@ window.DEFAULT_BANKS = [
           "Mixture",
           "A teleportation portal",
           "Element"
-        ]
+        ],
+        "explanation": "A compound forms when different elements bond chemically in a definite ratio; a mixture does not require bonding."
       },
       {
         "id": "science-3",
@@ -42,7 +44,7 @@ window.DEFAULT_BANKS = [
           "A tiny spaceship",
           "Individual atom"
         ],
-        "explanation": "Molecules can contain identical or different elements. Ionic solids form lattices rather than discrete molecules."
+        "explanation": "A molecule is a discrete group of bonded atoms. Ionic solids instead form extended lattices."
       },
       {
         "id": "science-4",
@@ -55,7 +57,8 @@ window.DEFAULT_BANKS = [
           "Element only",
           "Four types of space cheese",
           "Compound and molecule"
-        ]
+        ],
+        "explanation": "Each formula contains one kind of element but multiple bonded atoms, so each is an elemental molecule."
       },
       {
         "id": "science-5",
@@ -68,7 +71,8 @@ window.DEFAULT_BANKS = [
           "Element and molecule",
           "Two invisible dragons",
           "Compound only"
-        ]
+        ],
+        "explanation": "Ba and He represent individual elements. Neither symbol shows a bond to a second atom."
       },
       {
         "id": "science-6",
@@ -81,7 +85,8 @@ window.DEFAULT_BANKS = [
           "Element and molecule",
           "A pair of talking potatoes",
           "Mixture"
-        ]
+        ],
+        "explanation": "HCl and NH each contain two different elements bonded together, making them compound molecules."
       },
       {
         "id": "science-7",
@@ -95,7 +100,7 @@ window.DEFAULT_BANKS = [
           "Edible lightning",
           "Element"
         ],
-        "explanation": "Solid NaCl is an ionic compound, represented by a formula unit. Some classroom worksheets loosely call it a molecule."
+        "explanation": "Solid NaCl consists of oppositely charged sodium and chloride ions in a lattice, not individual covalent molecules."
       },
       {
         "id": "science-8",
@@ -108,7 +113,8 @@ window.DEFAULT_BANKS = [
           "2",
           "3000",
           "12"
-        ]
+        ],
+        "explanation": "Count distinct symbols: C, H and O. Subscripts count atoms, not different elements."
       },
       {
         "id": "science-9",
@@ -121,7 +127,8 @@ window.DEFAULT_BANKS = [
           "11",
           "1 million",
           "3"
-        ]
+        ],
+        "explanation": "Add the subscripts, including the unwritten 1 for oxygen: 3 + 8 + 1 = 12."
       },
       {
         "id": "science-10",
@@ -134,7 +141,8 @@ window.DEFAULT_BANKS = [
           "C=3, H=8, O=0",
           "C=800, H=300, O=100",
           "C=3, H=1, O=8"
-        ]
+        ],
+        "explanation": "Each subscript applies to the preceding symbol. Oxygen has no subscript, so it counts as one."
       },
       {
         "id": "science-11",
@@ -147,7 +155,8 @@ window.DEFAULT_BANKS = [
           "3",
           "88,888",
           "11"
-        ]
+        ],
+        "explanation": "Only C and H appear, so there are two elements regardless of their atom counts."
       },
       {
         "id": "science-12",
@@ -160,7 +169,8 @@ window.DEFAULT_BANKS = [
           "8",
           "4000",
           "10"
-        ]
+        ],
+        "explanation": "Add 3 carbon atoms and 8 hydrogen atoms: 3 + 8 = 11."
       },
       {
         "id": "science-13",
@@ -173,7 +183,8 @@ window.DEFAULT_BANKS = [
           "Na=1, H=1, C=4, O=3",
           "Na=100, H=100, C=100, O=100",
           "Na=1, H=1, C=1, O=12"
-        ]
+        ],
+        "explanation": "The 4 outside parentheses multiplies both C and O₃; Na and H are outside the group and count once each."
       },
       {
         "id": "science-14",
@@ -186,7 +197,8 @@ window.DEFAULT_BANKS = [
           "4 elements, 14 atoms",
           "900 elements, 9000 atoms",
           "3 elements, 18 atoms"
-        ]
+        ],
+        "explanation": "There are four distinct symbols. Add 1 + 1 + 4 + 12 to get 18 atoms."
       },
       {
         "id": "science-15",
@@ -199,7 +211,8 @@ window.DEFAULT_BANKS = [
           "H=3, C=3, O=2",
           "H=300, C=300, O=600",
           "H=9, C=3, O=6"
-        ]
+        ],
+        "explanation": "Multiply both C and O₂ by the outside 3; the H₃ outside parentheses is unchanged."
       },
       {
         "id": "science-16",
@@ -212,7 +225,8 @@ window.DEFAULT_BANKS = [
           "3 elements, 8 atoms",
           "900 elements, 12,000 atoms",
           "2 elements, 12 atoms"
-        ]
+        ],
+        "explanation": "Count H, C and O as three elements, then add 3 + 3 + 6 = 12 atoms."
       },
       {
         "id": "science-17",
@@ -225,7 +239,8 @@ window.DEFAULT_BANKS = [
           "Mg(NO₃)₂ and NH₄NO₂",
           "A pizza and a moon rock",
           "NaClO₃ and Co(NO₃)₃"
-        ]
+        ],
+        "explanation": "Mg(NO₃)₂ and Ca(ClO₃)₂ each have 1 + 2 + 6 = 9 atoms."
       },
       {
         "id": "science-18",
@@ -238,7 +253,8 @@ window.DEFAULT_BANKS = [
           "8",
           "9000",
           "6"
-        ]
+        ],
+        "explanation": "The outside 2 multiplies N and O₃: 1 Mg + 2 N + 6 O = 9."
       },
       {
         "id": "science-19",
@@ -251,7 +267,8 @@ window.DEFAULT_BANKS = [
           "7",
           "8000",
           "6"
-        ]
+        ],
+        "explanation": "There are two nitrogen atoms, four hydrogen atoms and two oxygen atoms: 2 + 4 + 2 = 8."
       },
       {
         "id": "science-20",
@@ -264,7 +281,8 @@ window.DEFAULT_BANKS = [
           "4",
           "5000",
           "3"
-        ]
+        ],
+        "explanation": "Na and Cl count once each and O counts three times: 1 + 1 + 3 = 5."
       },
       {
         "id": "science-21",
@@ -277,7 +295,8 @@ window.DEFAULT_BANKS = [
           "12",
           "13 million",
           "10"
-        ]
+        ],
+        "explanation": "The outside 3 multiplies the nitrate group: 1 Co + 3 N + 9 O = 13."
       },
       {
         "id": "science-22",
@@ -290,7 +309,8 @@ window.DEFAULT_BANKS = [
           "Only color or temperature changes count",
           "The substance starts singing karaoke",
           "Only a change in size"
-        ]
+        ],
+        "explanation": "These observations may indicate new substances forming. None alone guarantees a chemical reaction in every situation."
       },
       {
         "id": "science-23",
@@ -303,7 +323,8 @@ window.DEFAULT_BANKS = [
           "An undissolved solid added at the start",
           "A cloud of angry ghosts",
           "A gas formed during a reaction"
-        ]
+        ],
+        "explanation": "A precipitate is an insoluble solid that forms and separates from a solution."
       },
       {
         "id": "science-24",
@@ -316,7 +337,8 @@ window.DEFAULT_BANKS = [
           "Every bubble proves a reaction",
           "Bubbles are tiny alien messages",
           "Bubbles prove a reaction only when the liquid is warm"
-        ]
+        ],
+        "explanation": "Bubbles may come from a gas produced by a reaction, but boiling changes liquid into gas without changing chemical identity."
       },
       {
         "id": "science-25",
@@ -329,7 +351,8 @@ window.DEFAULT_BANKS = [
           "Melting, freezing, boiling, cutting, burning",
           "Teleporting, time travel, invisibility, magic, levitation",
           "Rusting, cutting, crushing, freezing, melting"
-        ]
+        ],
+        "explanation": "Each listed change alters shape or state without creating a new substance. Burning and rusting create new substances."
       },
       {
         "id": "science-26",
@@ -342,7 +365,8 @@ window.DEFAULT_BANKS = [
           "Shape",
           "Its ability to tell jokes",
           "Volume in every case"
-        ]
+        ],
+        "explanation": "A physical change may alter size, shape or state, but the substance's chemical identity remains the same."
       },
       {
         "id": "science-27",
@@ -355,7 +379,8 @@ window.DEFAULT_BANKS = [
           "Any mixture containing some water",
           "A liquid made of moonlight",
           "A solution with alcohol as solvent"
-        ]
+        ],
+        "explanation": "Aqueous means water is the solvent, the substance in which another substance dissolves."
       },
       {
         "id": "science-28",
@@ -368,7 +393,8 @@ window.DEFAULT_BANKS = [
           "Salt",
           "A mermaid",
           "The saltwater mixture itself"
-        ]
+        ],
+        "explanation": "Water does the dissolving and is the solvent. Salt is the dissolved solute."
       },
       {
         "id": "science-29",
@@ -381,7 +407,8 @@ window.DEFAULT_BANKS = [
           "Water",
           "A miniature submarine",
           "The container"
-        ]
+        ],
+        "explanation": "Salt dissolves in water, so salt is the solute and water is the solvent."
       },
       {
         "id": "science-30",
@@ -394,7 +421,8 @@ window.DEFAULT_BANKS = [
           "Decreases",
           "Turns into infinite gold",
           "Stays unchanged"
-        ]
+        ],
+        "explanation": "The same amount of dissolved solute remains in less solvent, increasing concentration."
       },
       {
         "id": "science-31",
@@ -407,7 +435,8 @@ window.DEFAULT_BANKS = [
           "Concentration stays unchanged",
           "The solution becomes a disco ball",
           "Concentration increases"
-        ]
+        ],
+        "explanation": "Adding water increases the amount of solvent without adding solute, reducing concentration."
       },
       {
         "id": "science-32",
@@ -420,7 +449,8 @@ window.DEFAULT_BANKS = [
           "Stirring, cooling and crushing",
           "Singing, dancing and asking the tablet politely",
           "Heating, cooling and leaving the tablet whole"
-        ]
+        ],
+        "explanation": "Stirring brings fresh solvent into contact, heating often speeds dissolution, and crushing increases surface area."
       },
       {
         "id": "science-33",
@@ -433,7 +463,8 @@ window.DEFAULT_BANKS = [
           "More mass is created",
           "The tablet becomes a tiny rocket",
           "The water becomes more concentrated before dissolving"
-        ]
+        ],
+        "explanation": "Smaller pieces expose more of the tablet to water at once, speeding dissolution."
       },
       {
         "id": "science-34",
@@ -446,7 +477,8 @@ window.DEFAULT_BANKS = [
           "1 N",
           "One billion banana-newtons",
           "Depends on the object's mass"
-        ]
+        ],
+        "explanation": "Balanced forces cancel in all directions, leaving a net force of zero newtons."
       },
       {
         "id": "science-35",
@@ -459,7 +491,8 @@ window.DEFAULT_BANKS = [
           "Balanced forces",
           "Invisible wizard spells",
           "Equal opposing forces only"
-        ]
+        ],
+        "explanation": "A nonzero net force causes acceleration, which can change speed, direction or both."
       },
       {
         "id": "science-36",
@@ -472,7 +505,8 @@ window.DEFAULT_BANKS = [
           "Unbalanced, because gravity acts",
           "The book is held up by unicorns",
           "No forces act on the book"
-        ]
+        ],
+        "explanation": "Gravity pulls downward while the table pushes upward with equal force; the net force is zero."
       },
       {
         "id": "science-37",
@@ -485,7 +519,8 @@ window.DEFAULT_BANKS = [
           "Unbalanced because the object is moving",
           "Powered by invisible hamsters",
           "There are no forces on the object in every case"
-        ]
+        ],
+        "explanation": "Constant velocity means zero acceleration. By Newton's laws the net force is zero."
       },
       {
         "id": "science-38",
@@ -498,7 +533,8 @@ window.DEFAULT_BANKS = [
           "Balanced because speed stays constant",
           "The object is controlled by ghosts",
           "No forces act"
-        ]
+        ],
+        "explanation": "A change in direction is a change in velocity even if speed is constant, so a net force acts."
       },
       {
         "id": "science-39",
@@ -511,7 +547,8 @@ window.DEFAULT_BANKS = [
           "Second law",
           "Newton's law of flying tacos",
           "Third law"
-        ]
+        ],
+        "explanation": "Newton's first law says motion stays unchanged unless a nonzero net force acts. This is inertia."
       },
       {
         "id": "science-40",
@@ -524,7 +561,8 @@ window.DEFAULT_BANKS = [
           "Any single force, even if canceled",
           "A wizard's command",
           "Zero net force"
-        ]
+        ],
+        "explanation": "A nonzero net force causes acceleration. Balanced forces cannot change an object's velocity."
       },
       {
         "id": "science-41",
@@ -538,7 +576,7 @@ window.DEFAULT_BANKS = [
           "Flies to Mars",
           "Speeds up; net 2000 N right"
         ],
-        "explanation": "The review car appears to face left. Net force is 2000 N right, opposite its motion. If moving right instead, it would speed up."
+        "explanation": "8000 − 6000 = 2000 N right. Because the car is moving left, that force opposes its motion and initially slows it down."
       },
       {
         "id": "science-42",
@@ -551,7 +589,8 @@ window.DEFAULT_BANKS = [
           "40 N right",
           "8000 N upward from a dragon",
           "80 N left"
-        ]
+        ],
+        "explanation": "Opposite forces subtract: 60 − 20 = 40 N toward the larger leftward force."
       },
       {
         "id": "science-43",
@@ -564,7 +603,8 @@ window.DEFAULT_BANKS = [
           "25 N down",
           "9000 N sideways by magic",
           "75 N up"
-        ]
+        ],
+        "explanation": "Subtract the downward force from the upward force: 50 − 25 = 25 N upward."
       },
       {
         "id": "science-44",
@@ -577,7 +617,8 @@ window.DEFAULT_BANKS = [
           "5 N",
           "5000 N from superhero strength",
           "30 N"
-        ]
+        ],
+        "explanation": "Forces in the same direction add: 30 + 25 = 55 N."
       },
       {
         "id": "science-45",
@@ -590,7 +631,8 @@ window.DEFAULT_BANKS = [
           "Moves at constant speed east",
           "Shoots into outer space",
           "Accelerates west"
-        ]
+        ],
+        "explanation": "The eastward force exceeds the westward force by 0.7 N, so the resting object accelerates east."
       },
       {
         "id": "science-46",
@@ -604,7 +646,7 @@ window.DEFAULT_BANKS = [
           "7000 N straight up",
           "6.3 N east"
         ],
-        "explanation": "3.5 − 2.8 = 0.7 N east."
+        "explanation": "Subtract the opposing forces: 3.5 − 2.8 = 0.7 N in the direction of the larger force, east."
       },
       {
         "id": "science-47",
@@ -618,7 +660,7 @@ window.DEFAULT_BANKS = [
           "Distance × the number of dinosaurs",
           "Add all speeds regardless of elapsed time"
         ],
-        "explanation": "Total elapsed time includes any stops."
+        "explanation": "Average speed equals the total distance traveled divided by all elapsed time, including stops."
       },
       {
         "id": "science-48",
@@ -631,7 +673,8 @@ window.DEFAULT_BANKS = [
           "Speed includes direction and velocity does not",
           "Velocity measures how tasty an object is",
           "Both always include direction"
-        ]
+        ],
+        "explanation": "Speed is a scalar; velocity describes speed with direction, such as 20 m/s north."
       },
       {
         "id": "science-49",
@@ -644,7 +687,8 @@ window.DEFAULT_BANKS = [
           "4 h",
           "4500 years",
           "3 h"
-        ]
+        ],
+        "explanation": "Time = distance ÷ speed = 270 ÷ 60 = 4.5 hours."
       },
       {
         "id": "science-50",
@@ -657,7 +701,8 @@ window.DEFAULT_BANKS = [
           "80 km/h",
           "9000 km/h",
           "60 km/h"
-        ]
+        ],
+        "explanation": "Speed = distance ÷ time = 270 ÷ 3 = 90 km/h."
       },
       {
         "id": "science-51",
@@ -671,7 +716,7 @@ window.DEFAULT_BANKS = [
           "420 light-years per second",
           "420 mph north"
         ],
-        "explanation": "525 ÷ 1.25 = 420 km/h north, not miles per hour."
+        "explanation": "Velocity = displacement ÷ time = 525 ÷ 1.25 = 420 km/h north. Keep the direction and kilometer units."
       },
       {
         "id": "science-52",
@@ -684,7 +729,8 @@ window.DEFAULT_BANKS = [
           "The slowest nonzero speed",
           "A jump into hyperspace",
           "No motion"
-        ]
+        ],
+        "explanation": "Slope equals distance change divided by time change. The steepest rising segment covers the most distance per unit time."
       },
       {
         "id": "science-53",
@@ -697,7 +743,8 @@ window.DEFAULT_BANKS = [
           "Constant nonzero speed",
           "The object has turned into a pancake",
           "Maximum speed"
-        ]
+        ],
+        "explanation": "A horizontal line has zero slope, meaning distance does not change as time passes."
       },
       {
         "id": "science-54",
@@ -710,7 +757,8 @@ window.DEFAULT_BANKS = [
           "0.5 m/s",
           "A slope of spaghetti",
           "Both speeds have equal slopes"
-        ]
+        ],
+        "explanation": "On identical graph axes, slope equals speed. A slope of 2 m/s is four times as steep as 0.5 m/s."
       },
       {
         "id": "science-55",
@@ -723,7 +771,8 @@ window.DEFAULT_BANKS = [
           "3 m/s",
           "2000 m/s",
           "18 m/s"
-        ]
+        ],
+        "explanation": "Divide 6 meters by 3 seconds to get 2 m/s."
       },
       {
         "id": "science-56",
@@ -736,7 +785,8 @@ window.DEFAULT_BANKS = [
           "1 m/s",
           "5000 m/s",
           "5 m/s"
-        ]
+        ],
+        "explanation": "A stopped car covers no distance, so 0 ÷ 5 = 0 m/s."
       },
       {
         "id": "science-57",
@@ -749,7 +799,8 @@ window.DEFAULT_BANKS = [
           "2 m/s",
           "1000 m/s",
           "4 m/s"
-        ]
+        ],
+        "explanation": "Distance changes by 8 − 6 = 2 m over 10 − 8 = 2 s, so speed is 1 m/s."
       },
       {
         "id": "science-58",
@@ -762,7 +813,8 @@ window.DEFAULT_BANKS = [
           "Both have the same speed",
           "Neither moves because time is imaginary",
           "2 m in 2 s"
-        ]
+        ],
+        "explanation": "6 ÷ 3 = 2 m/s, whereas 2 ÷ 2 = 1 m/s. The first trip is faster."
       },
       {
         "id": "science-59",
@@ -775,7 +827,8 @@ window.DEFAULT_BANKS = [
           "(0,0), (3,6), (8,0), (10,2)",
           "A graph shaped like a giraffe",
           "(0,0), (3,6), (5,6), (7,8)"
-        ]
+        ],
+        "explanation": "The car reaches 6 m at 3 s, remains there until 8 s, then reaches 8 m at 10 s."
       },
       {
         "id": "science-60",
@@ -788,7 +841,8 @@ window.DEFAULT_BANKS = [
           "400 m/min",
           "200,000 m/min",
           "800 m/min"
-        ]
+        ],
+        "explanation": "Average speed = 400 ÷ 2 = 200 meters per minute."
       },
       {
         "id": "science-61",
@@ -801,7 +855,8 @@ window.DEFAULT_BANKS = [
           "100 m/min",
           "9000 m/min",
           "200 m/min"
-        ]
+        ],
+        "explanation": "The runner's position is unchanged over those two minutes, so the speed is zero."
       },
       {
         "id": "science-62",
@@ -815,7 +870,7 @@ window.DEFAULT_BANKS = [
           "133,000 m/min",
           "400.0 m/min"
         ],
-        "explanation": "(800 − 400) ÷ 3 = 133.3 m/min. These are explicit practice values; read the original graph approximately."
+        "explanation": "The runner covers 800 − 400 = 400 m in 3 min. 400 ÷ 3 rounds to 133.3 m/min."
       },
       {
         "id": "science-63",
@@ -828,7 +883,8 @@ window.DEFAULT_BANKS = [
           "Thermal energy total",
           "A particle happiness meter",
           "Mass"
-        ]
+        ],
+        "explanation": "Temperature relates to the average kinetic energy of particles, not the total energy of the entire object."
       },
       {
         "id": "science-64",
@@ -841,7 +897,8 @@ window.DEFAULT_BANKS = [
           "Convection",
           "Telepathy",
           "Radiation"
-        ]
+        ],
+        "explanation": "Conduction transfers thermal energy through direct interaction between neighboring particles."
       },
       {
         "id": "science-65",
@@ -854,7 +911,8 @@ window.DEFAULT_BANKS = [
           "Temperature",
           "Magic sparkle power",
           "Kinetic energy of one particle"
-        ]
+        ],
+        "explanation": "Heat is energy transferred because of a temperature difference, rather than a measure of temperature itself."
       },
       {
         "id": "science-66",
@@ -867,7 +925,8 @@ window.DEFAULT_BANKS = [
           "Conduction",
           "Levitation",
           "Radiation"
-        ]
+        ],
+        "explanation": "Convection transfers heat through the bulk movement of fluids such as water or air."
       },
       {
         "id": "science-67",
@@ -880,7 +939,8 @@ window.DEFAULT_BANKS = [
           "Conduction through the metal kettle",
           "Water doing a victory dance",
           "Radiation only"
-        ]
+        ],
+        "explanation": "Heated water becomes less dense and rises while cooler water sinks, producing convection currents."
       },
       {
         "id": "science-68",
@@ -893,7 +953,8 @@ window.DEFAULT_BANKS = [
           "Convection only",
           "Fire sending text messages",
           "Conduction through direct contact"
-        ]
+        ],
+        "explanation": "Thermal radiation carries energy as electromagnetic waves and can travel through empty space."
       },
       {
         "id": "science-69",
@@ -906,7 +967,8 @@ window.DEFAULT_BANKS = [
           "Decreases",
           "Particles learn to fly",
           "Remains unchanged"
-        ]
+        ],
+        "explanation": "Higher temperature generally means greater average particle kinetic energy."
       },
       {
         "id": "science-70",
@@ -919,7 +981,8 @@ window.DEFAULT_BANKS = [
           "Increases",
           "Particles turn into tiny dinosaurs",
           "Remains unchanged"
-        ]
+        ],
+        "explanation": "Lower temperature means lower average particle kinetic energy."
       },
       {
         "id": "science-71",
@@ -932,7 +995,8 @@ window.DEFAULT_BANKS = [
           "From ice to juice",
           "From the glass into another galaxy",
           "Both directions equally while temperatures differ"
-        ]
+        ],
+        "explanation": "Heat flows naturally from the warmer juice to the colder ice, warming or melting the ice while cooling the juice."
       },
       {
         "id": "science-72",
@@ -945,7 +1009,8 @@ window.DEFAULT_BANKS = [
           "When both objects have equal mass",
           "When the objects get bored",
           "When one object stops moving entirely"
-        ]
+        ],
+        "explanation": "At thermal equilibrium both objects have equal temperature, so there is no net transfer of heat."
       },
       {
         "id": "science-73",
@@ -959,7 +1024,7 @@ window.DEFAULT_BANKS = [
           "Cotton candy and bubble gum",
           "Solid rock only"
         ],
-        "explanation": "Jupiter and Saturn are gas giants; Uranus and Neptune are ice giants. The crossword expects gas."
+        "explanation": "Jupiter and Saturn are gas giants; Uranus and Neptune are ice giants with gaseous atmospheres and substantial icy materials."
       },
       {
         "id": "science-74",
@@ -972,7 +1037,8 @@ window.DEFAULT_BANKS = [
           "Rock and ice primarily",
           "Chocolate and marshmallows",
           "Gas only"
-        ]
+        ],
+        "explanation": "Mercury, Venus, Earth and Mars are terrestrial planets made primarily of rock and metal."
       },
       {
         "id": "science-75",
@@ -985,7 +1051,8 @@ window.DEFAULT_BANKS = [
           "Hydrosphere",
           "A giant space blanket knitted by aliens",
           "Magnetosphere"
-        ]
+        ],
+        "explanation": "An atmosphere is a layer of gas held around a planet by gravity."
       },
       {
         "id": "science-76",
@@ -998,7 +1065,8 @@ window.DEFAULT_BANKS = [
           "Comet",
           "A flying refrigerator",
           "Moon"
-        ]
+        ],
+        "explanation": "An asteroid is generally a small rocky or metallic body orbiting the Sun; comets contain substantial ice."
       },
       {
         "id": "science-77",
@@ -1011,7 +1079,8 @@ window.DEFAULT_BANKS = [
           "Nitrogen",
           "Pizza vapor",
           "Argon"
-        ]
+        ],
+        "explanation": "Dry air is about 78% nitrogen and 21% oxygen, making oxygen the second most abundant gas."
       },
       {
         "id": "science-78",
@@ -1024,7 +1093,8 @@ window.DEFAULT_BANKS = [
           "Planet",
           "A cosmic bowling ball",
           "Asteroid"
-        ]
+        ],
+        "explanation": "A dwarf planet orbits the Sun, is nearly round, and has not cleared its orbital neighborhood; it is not a satellite."
       },
       {
         "id": "science-79",
@@ -1037,7 +1107,8 @@ window.DEFAULT_BANKS = [
           "Oxygen",
           "Unicorn breath",
           "Carbon dioxide"
-        ]
+        ],
+        "explanation": "Dry air is about 78% nitrogen, more than any other atmospheric gas."
       },
       {
         "id": "science-80",
@@ -1050,7 +1121,8 @@ window.DEFAULT_BANKS = [
           "Inertia alone",
           "Invisible strings tied to the Sun",
           "Magnetism alone"
-        ]
+        ],
+        "explanation": "Gravity pulls planets toward the Sun while their forward motion keeps them traveling in orbit."
       },
       {
         "id": "science-81",
@@ -1063,7 +1135,8 @@ window.DEFAULT_BANKS = [
           "Asteroid",
           "A rocket-powered snowman",
           "Moon"
-        ]
+        ],
+        "explanation": "As a comet approaches the Sun, heating releases gas and dust, which can form a tail."
       },
       {
         "id": "science-82",
@@ -1076,7 +1149,8 @@ window.DEFAULT_BANKS = [
           "Dwarf planet",
           "A giant disco ball",
           "Asteroid"
-        ]
+        ],
+        "explanation": "A planet orbits the Sun, is nearly round and has cleared its orbital neighborhood."
       },
       {
         "id": "science-83",
@@ -1089,7 +1163,8 @@ window.DEFAULT_BANKS = [
           "Planet",
           "A space hamster",
           "Asteroid"
-        ]
+        ],
+        "explanation": "A moon is a natural object orbiting a planet or another nonstellar body."
       },
       {
         "id": "science-84",
@@ -1102,7 +1177,8 @@ window.DEFAULT_BANKS = [
           "Polaris",
           "A giant glowing toaster",
           "Sirius"
-        ]
+        ],
+        "explanation": "The Sun is our solar system's central star; its gravity dominates planetary orbits."
       },
       {
         "id": "science-85",
@@ -1116,7 +1192,7 @@ window.DEFAULT_BANKS = [
           "A planet made of cheese",
           "Venus"
         ],
-        "explanation": "Earth. Venus and Mars are near the boundaries depending on the model."
+        "explanation": "Earth is the only planet currently known to support life and lies comfortably within the habitable zone."
       },
       {
         "id": "science-86",
@@ -1130,7 +1206,7 @@ window.DEFAULT_BANKS = [
           "An endless supply of video games",
           "An oxygen-containing atmosphere alone"
         ],
-        "explanation": "Not every form of life needs oxygen; the school review emphasizes water, oxygen and atmosphere."
+        "explanation": "Liquid water, suitable temperatures and a protective atmosphere help support familiar life; oxygen is important for many complex organisms."
       },
       {
         "id": "science-87",
@@ -1143,7 +1219,8 @@ window.DEFAULT_BANKS = [
           "Divergent",
           "Dance-off boundary",
           "Transform"
-        ]
+        ],
+        "explanation": "Arrows pointing toward each other show plates converging or colliding."
       },
       {
         "id": "science-88",
@@ -1156,7 +1233,8 @@ window.DEFAULT_BANKS = [
           "Convergent",
           "Pizza-slice boundary",
           "Transform"
-        ]
+        ],
+        "explanation": "Arrows pointing away from each other show plates diverging or separating."
       },
       {
         "id": "science-89",
@@ -1169,7 +1247,8 @@ window.DEFAULT_BANKS = [
           "Convergent",
           "Moonwalk boundary",
           "Divergent"
-        ]
+        ],
+        "explanation": "Transform boundaries occur where plates move horizontally past each other."
       },
       {
         "id": "science-90",
@@ -1182,7 +1261,8 @@ window.DEFAULT_BANKS = [
           "Seafloor spreading",
           "Continents riding giant turtles",
           "Superposition"
-        ]
+        ],
+        "explanation": "Matching fossils and geological features across oceans indicate that continents were once connected and later moved apart."
       },
       {
         "id": "science-91",
@@ -1195,7 +1275,8 @@ window.DEFAULT_BANKS = [
           "C",
           "The layer made of gummy bears",
           "A"
-        ]
+        ],
+        "explanation": "The law of superposition says lower layers are older in an undisturbed sequence, so bottom layer D is oldest."
       },
       {
         "id": "science-92",
@@ -1208,7 +1289,8 @@ window.DEFAULT_BANKS = [
           "A, B, D, C",
           "Tuesday, pizza, moon, banana",
           "D, C, B, A"
-        ]
+        ],
+        "explanation": "In an undisturbed sequence, the top layer is youngest and the bottom layer is oldest: A, B, C, D."
       },
       {
         "id": "science-93",
@@ -1221,7 +1303,8 @@ window.DEFAULT_BANKS = [
           "Mountains, trenches, hurricanes and rifts",
           "Roller coasters and giant pizza ovens",
           "Ridges, faults, tornadoes and blizzards"
-        ]
+        ],
+        "explanation": "Plate collisions, spreading and sliding create geological features such as ridges, trenches, faults and volcanoes, unlike weather phenomena."
       },
       {
         "id": "science-94",
@@ -1234,7 +1317,8 @@ window.DEFAULT_BANKS = [
           "Hurricane",
           "A meteor made of candy",
           "Typhoon"
-        ]
+        ],
+        "explanation": "Moving plates can build stress along faults; sudden release of that stress produces earthquakes."
       },
       {
         "id": "science-95",
@@ -1247,7 +1331,8 @@ window.DEFAULT_BANKS = [
           "Ocean trench",
           "A giant swimming pool for aliens",
           "Folded mountain range"
-        ]
+        ],
+        "explanation": "At divergent ocean boundaries, plates pull apart and magma forms new crust along a mid-ocean ridge."
       },
       {
         "id": "science-96",
@@ -1261,7 +1346,7 @@ window.DEFAULT_BANKS = [
           "A giant underwater theme park",
           "Transform fault only"
         ],
-        "explanation": "A trench and volcanic island arc."
+        "explanation": "One oceanic plate sinks beneath the other, forming a trench; magma rising above the subduction zone can form a volcanic island arc."
       },
       {
         "id": "science-97",
@@ -1275,7 +1360,7 @@ window.DEFAULT_BANKS = [
           "300 carbon, 800 hydrogen",
           "8 carbon, 3 hydrogen"
         ],
-        "explanation": "A subscript counts the preceding element."
+        "explanation": "The 3 after C means three carbon atoms and the 8 after H means eight hydrogen atoms."
       },
       {
         "id": "science-98",
@@ -1289,7 +1374,7 @@ window.DEFAULT_BANKS = [
           "9000",
           "6"
         ],
-        "explanation": "1 + 2 + 6 = 9."
+        "explanation": "The outside 2 multiplies ClO₃, giving 1 Ca + 2 Cl + 6 O = 9 atoms."
       },
       {
         "id": "science-99",
@@ -1303,7 +1388,7 @@ window.DEFAULT_BANKS = [
           "Both measure brain power",
           "Both measure acceleration"
         ],
-        "explanation": "Only velocity includes direction."
+        "explanation": "Both speed and velocity describe how fast something moves; velocity additionally includes direction."
       },
       {
         "id": "science-100",
@@ -1317,7 +1402,7 @@ window.DEFAULT_BANKS = [
           "During the age of dinosaurs",
           "30–50 seconds"
         ],
-        "explanation": "The graph rises gently from 10–30 s and is flat from 30–50 s."
+        "explanation": "The moving slopes are 20 ÷ 10 = 2, 10 ÷ 20 = 0.5 and 30 ÷ 10 = 3 m/s. The middle moving interval is slowest."
       },
       {
         "id": "science-101",
@@ -1331,7 +1416,7 @@ window.DEFAULT_BANKS = [
           "After the graph launches into space",
           "10–30 seconds"
         ],
-        "explanation": "The steepest rising segment is fastest."
+        "explanation": "The slopes are 2, 0.5, 0 and 3 m/s. The greatest speed is 3 m/s from 50 to 60 seconds."
       },
       {
         "id": "science-102",
@@ -1345,7 +1430,7 @@ window.DEFAULT_BANKS = [
           "A zone full of floating pizza",
           "Any orbit where a planet has oxygen"
         ],
-        "explanation": "The habitable zone depends on the star and assumptions about a planet's atmosphere; being in it does not guarantee life."
+        "explanation": "The habitable zone is a range of distances, not one exact orbit. Suitable atmospheric conditions are needed for liquid water; location alone does not guarantee life."
       }
     ]
   },
@@ -1365,7 +1450,8 @@ window.DEFAULT_BANKS = [
           "Region",
           "Human-pizza interaction",
           "Location"
-        ]
+        ],
+        "explanation": "Human-environment interaction concerns how people adapt to, depend on and modify their surroundings."
       },
       {
         "id": "history-2",
@@ -1378,7 +1464,8 @@ window.DEFAULT_BANKS = [
           "North Central Plains",
           "The great marshmallow plains",
           "Mountains and Basins"
-        ]
+        ],
+        "explanation": "The Great Plains include the Texas High Plains, a windy, relatively flat region supplied in part by the Ogallala Aquifer."
       },
       {
         "id": "history-3",
@@ -1391,7 +1478,8 @@ window.DEFAULT_BANKS = [
           "Near rivers but never near coasts",
           "On giant floating skateboards",
           "Near mineral deposits regardless of water"
-        ]
+        ],
+        "explanation": "Rivers and coastal access provided water, transportation and trade opportunities that helped settlements grow."
       },
       {
         "id": "history-4",
@@ -1404,7 +1492,8 @@ window.DEFAULT_BANKS = [
           "Only food and clothing",
           "They used buffalo as Wi-Fi routers",
           "Only transportation"
-        ]
+        ],
+        "explanation": "Plains peoples used buffalo for meat, hides for clothing and shelter, and bones and other parts for tools."
       },
       {
         "id": "history-5",
@@ -1417,7 +1506,8 @@ window.DEFAULT_BANKS = [
           "Sedentary farming in permanent towns",
           "They commuted by flying carpet",
           "Primarily coastal fishing"
-        ]
+        ],
+        "explanation": "Many Apache and Comanche groups followed migrating buffalo herds rather than remaining in permanent farming villages."
       },
       {
         "id": "history-6",
@@ -1430,7 +1520,8 @@ window.DEFAULT_BANKS = [
           "Deer alone",
           "Chocolate dinosaurs",
           "Fish from coastal waters"
-        ]
+        ],
+        "explanation": "Buffalo were a major source of food for Plains groups and also provided hides and materials for tools."
       },
       {
         "id": "history-7",
@@ -1443,7 +1534,8 @@ window.DEFAULT_BANKS = [
           "Different climates but identical resources",
           "Each group received a magic culture kit",
           "All groups used the same resources"
-        ]
+        ],
+        "explanation": "Texas has different climates, terrain and natural resources, so groups developed different ways of obtaining food, shelter and other necessities."
       },
       {
         "id": "history-8",
@@ -1457,7 +1549,7 @@ window.DEFAULT_BANKS = [
           "They challenged everyone to dance battles",
           "They had no contact with Native Americans"
         ],
-        "explanation": "The review's handwritten response indicates harsh treatment; the original classroom passage was not provided."
+        "explanation": "The review indicates that friars criticized harsh treatment by soldiers. The original classroom passage was not supplied, so its exact wording remains unverified."
       },
       {
         "id": "history-9",
@@ -1470,7 +1562,8 @@ window.DEFAULT_BANKS = [
           "Mexico declared independence in 1810",
           "Mexico won an intergalactic tournament",
           "Texas annexation in 1845"
-        ]
+        ],
+        "explanation": "Mexico achieved independence from Spain in 1821, beginning the Mexican National Era in Texas."
       },
       {
         "id": "history-10",
@@ -1483,7 +1576,8 @@ window.DEFAULT_BANKS = [
           "The Mexican War of Independence",
           "A rebellion against homework",
           "The US–Mexican War"
-        ]
+        ],
+        "explanation": "These events increased tensions between Texas settlers and the Mexican government, contributing to the Texas Revolution of 1835–1836."
       },
       {
         "id": "history-11",
@@ -1496,7 +1590,8 @@ window.DEFAULT_BANKS = [
           "Fredonian Rebellion itself",
           "A report from a time-traveling cowboy",
           "Travis's Alamo letter"
-        ]
+        ],
+        "explanation": "Mier y Terán warned about growing US influence in Texas, helping prompt Mexico's 1830 restrictions."
       },
       {
         "id": "history-12",
@@ -1509,7 +1604,8 @@ window.DEFAULT_BANKS = [
           "Turtle Bayou Resolutions",
           "The Great Taco Rebellion",
           "Battle of Gonzales"
-        ]
+        ],
+        "explanation": "The Fredonian Rebellion was an unsuccessful attempt in 1826–1827 to establish independence near Nacogdoches."
       },
       {
         "id": "history-13",
@@ -1522,7 +1618,8 @@ window.DEFAULT_BANKS = [
           "Restricted immigration from Europe instead of the US",
           "Required immigrants to arrive by spaceship",
           "Encouraged unlimited US immigration"
-        ]
+        ],
+        "explanation": "The 1830 law restricted further immigration from the United States in an effort to limit US influence."
       },
       {
         "id": "history-14",
@@ -1535,7 +1632,8 @@ window.DEFAULT_BANKS = [
           "Decreased military presence",
           "Replaced soldiers with robots",
           "Ended all border patrols"
-        ]
+        ],
+        "explanation": "Mexico strengthened its military presence and established additional posts to enforce its authority."
       },
       {
         "id": "history-15",
@@ -1548,7 +1646,8 @@ window.DEFAULT_BANKS = [
           "Tariffs only on goods exported from Texas",
           "A tax on bad jokes",
           "Eliminated all tariffs"
-        ]
+        ],
+        "explanation": "The law imposed customs duties on imports, increasing tensions over trade with the United States."
       },
       {
         "id": "history-16",
@@ -1561,7 +1660,8 @@ window.DEFAULT_BANKS = [
           "Required freeing every enslaved person immediately",
           "Required everyone to own a pet dragon",
           "Encouraged more importation of enslaved people"
-        ]
+        ],
+        "explanation": "Mexico restricted the further introduction of enslaved people; the law did not require settlers to purchase them."
       },
       {
         "id": "history-17",
@@ -1574,7 +1674,8 @@ window.DEFAULT_BANKS = [
           "Expand US immigration under Mexican supervision",
           "Make Texas the moon's capital",
           "Establish Texas independence"
-        ]
+        ],
+        "explanation": "Mexico sought to strengthen control of Texas and reduce the risk that growing US immigration would weaken its authority."
       },
       {
         "id": "history-18",
@@ -1587,7 +1688,8 @@ window.DEFAULT_BANKS = [
           "A federal system giving all authority to the national government",
           "Free ice cream for every citizen",
           "Centralized dictatorship"
-        ]
+        ],
+        "explanation": "The federal Constitution of 1824 distributed power between the national and state governments; Texans favored more local authority."
       },
       {
         "id": "history-19",
@@ -1601,7 +1703,7 @@ window.DEFAULT_BANKS = [
           "The royal order of dancing armadillos",
           "Immediate independence from Mexico"
         ],
-        "explanation": "In 1832 settlers backed Santa Anna, who was then supporting federalism, and opposed the centralist government."
+        "explanation": "In 1832 the settlers supported federalism and Santa Anna, who at that time opposed the centralist government."
       },
       {
         "id": "history-20",
@@ -1614,7 +1716,8 @@ window.DEFAULT_BANKS = [
           "They declared complete independence from Mexico",
           "They voted to move Texas to Mars",
           "They supported Mexico's centralist government"
-        ]
+        ],
+        "explanation": "The resolutions asserted loyalty to Mexican federalism rather than proclaiming Texas independence."
       },
       {
         "id": "history-21",
@@ -1628,7 +1731,7 @@ window.DEFAULT_BANKS = [
           "Austin lost his favorite cowboy hat",
           "The Battle of San Jacinto"
         ],
-        "explanation": "Austin's imprisonment is the review's answer; the Texas Revolution had multiple causes."
+        "explanation": "Austin was imprisoned after advocating for Texas interests in Mexico. The review treats his arrest as a major escalation, though the Revolution had multiple causes."
       },
       {
         "id": "history-22",
@@ -1641,7 +1744,8 @@ window.DEFAULT_BANKS = [
           "Anastasio Bustamante",
           "King of the Moon",
           "George Childress"
-        ]
+        ],
+        "explanation": "Santa Anna moved away from the federal system toward centralist rule, provoking resistance in Texas and elsewhere in Mexico."
       },
       {
         "id": "history-23",
@@ -1654,7 +1758,8 @@ window.DEFAULT_BANKS = [
           "The Mexican Constitution of 1824",
           "The invention of the taco",
           "The Law of April 6, 1830"
-        ]
+        ],
+        "explanation": "The Texas Declaration of Independence listed grievances against the Mexican government, including denial of rights and representation."
       },
       {
         "id": "history-24",
@@ -1667,7 +1772,8 @@ window.DEFAULT_BANKS = [
           "Battle of the Alamo",
           "The Great Water Balloon Battle",
           "Battle of San Jacinto"
-        ]
+        ],
+        "explanation": "The Battle of Gonzales arose over a cannon in October 1835 and is commonly called the first battle of the Texas Revolution."
       },
       {
         "id": "history-25",
@@ -1680,7 +1786,8 @@ window.DEFAULT_BANKS = [
           "James Bowie",
           "A talking cannon",
           "Sam Houston"
-        ]
+        ],
+        "explanation": "William B. Travis wrote the famous appeal from the Alamo, asking for aid and declaring his determination to resist."
       },
       {
         "id": "history-26",
@@ -1693,7 +1800,8 @@ window.DEFAULT_BANKS = [
           "Texas Declaration of Independence",
           "An invitation to a space rodeo",
           "Mier y Terán Report"
-        ]
+        ],
+        "explanation": "Travis's letter appealed for reinforcements and became famous for the phrase Victory or Death."
       },
       {
         "id": "history-27",
@@ -1706,7 +1814,8 @@ window.DEFAULT_BANKS = [
           "William B. Travis",
           "Sheriff Buzz Lightyear",
           "Lorenzo de Zavala"
-        ]
+        ],
+        "explanation": "James C. Neill commanded the Alamo before departing; Travis and Bowie then shared leadership."
       },
       {
         "id": "history-28",
@@ -1719,7 +1828,8 @@ window.DEFAULT_BANKS = [
           "William B. Travis and James C. Neill",
           "Batman and Robin",
           "Sam Houston and George Childress"
-        ]
+        ],
+        "explanation": "Travis commanded regular troops while Bowie led volunteers; they agreed to share command."
       },
       {
         "id": "history-29",
@@ -1732,7 +1842,8 @@ window.DEFAULT_BANKS = [
           "It ended the revolution immediately",
           "It gave Texans magical powers",
           "It persuaded Mexico to recognize independence immediately"
-        ]
+        ],
+        "explanation": "Although the Alamo fell, its defenders became a rallying symbol that encouraged continued resistance."
       },
       {
         "id": "history-30",
@@ -1745,7 +1856,8 @@ window.DEFAULT_BANKS = [
           "David G. Burnet",
           "A cowboy from Neptune",
           "Stephen F. Austin"
-        ]
+        ],
+        "explanation": "Lorenzo de Zavala was elected vice president of the interim Texas government in 1836; David G. Burnet was president."
       },
       {
         "id": "history-31",
@@ -1758,7 +1870,8 @@ window.DEFAULT_BANKS = [
           "Lorenzo de Zavala",
           "An anonymous singing armadillo",
           "James Bowie"
-        ]
+        ],
+        "explanation": "George Childress was the principal author of the declaration adopted by the Convention of 1836."
       },
       {
         "id": "history-32",
@@ -1771,7 +1884,8 @@ window.DEFAULT_BANKS = [
           "San Felipe de Austin",
           "The Moon's Sea of Tranquility",
           "Gonzales"
-        ]
+        ],
+        "explanation": "Delegates met at Washington-on-the-Brazos during the Convention of 1836 and adopted the declaration there."
       },
       {
         "id": "history-33",
@@ -1784,7 +1898,8 @@ window.DEFAULT_BANKS = [
           "March 6, 1836",
           "July 4, 3026",
           "April 21, 1836"
-        ]
+        ],
+        "explanation": "The declaration was adopted March 2, 1836; March 6 marks the Alamo's fall and April 21 marks San Jacinto."
       },
       {
         "id": "history-34",
@@ -1797,7 +1912,8 @@ window.DEFAULT_BANKS = [
           "A federal republic under the Constitution of 1824",
           "A kingdom ruled by a giant taco",
           "A representative democracy with strong local authority"
-        ]
+        ],
+        "explanation": "The declaration criticized Mexico's departure from federal constitutional government toward centralized military rule."
       },
       {
         "id": "history-35",
@@ -1810,7 +1926,8 @@ window.DEFAULT_BANKS = [
           "Lack of jury trial but full religious liberty",
           "A ban on wearing superhero capes",
           "Too much representation in government"
-        ]
+        ],
+        "explanation": "The delegates complained of restrictions on religious liberty, lack of jury trials and inadequate political representation."
       },
       {
         "id": "history-36",
@@ -1823,7 +1940,8 @@ window.DEFAULT_BANKS = [
           "Excessive spending on public schools",
           "A ban on dragon-training academies",
           "Too many public universities in Texas"
-        ]
+        ],
+        "explanation": "The declaration specifically criticized the failure to establish a system of public education."
       },
       {
         "id": "history-37",
@@ -1836,7 +1954,8 @@ window.DEFAULT_BANKS = [
           "Too much freedom to bear arms",
           "A shortage of lightsabers",
           "Lack of military troops in Texas"
-        ]
+        ],
+        "explanation": "The delegates protested efforts to disarm citizens and the use of military power against them."
       },
       {
         "id": "history-38",
@@ -1849,7 +1968,8 @@ window.DEFAULT_BANKS = [
           "Texas was granted separate statehood but denied petition rights",
           "Texas was not given a spaceship",
           "Texas had too much representation"
-        ]
+        ],
+        "explanation": "The declaration complained that Texas had been denied separate statehood and that petitions for relief had not been respected."
       },
       {
         "id": "history-39",
@@ -1862,7 +1982,8 @@ window.DEFAULT_BANKS = [
           "Battle of the Alamo",
           "The Great Cowboy Dance-Off",
           "Battle of Gonzales"
-        ]
+        ],
+        "explanation": "The Goliad Massacre involved the execution of James Fannin and other Texan prisoners after their surrender, despite Urrea's opposition."
       },
       {
         "id": "history-40",
@@ -1875,7 +1996,8 @@ window.DEFAULT_BANKS = [
           "Battle of Gonzales",
           "Battle of the Moon Cowboys",
           "Battle of the Alamo"
-        ]
+        ],
+        "explanation": "San Jacinto was the decisive Texan victory that effectively ended the Revolution in April 1836."
       },
       {
         "id": "history-41",
@@ -1888,7 +2010,8 @@ window.DEFAULT_BANKS = [
           "General José de Urrea",
           "General Darth Vader",
           "James Fannin"
-        ]
+        ],
+        "explanation": "Santa Anna was the Mexican leader captured following the Battle of San Jacinto."
       },
       {
         "id": "history-42",
@@ -1901,7 +2024,8 @@ window.DEFAULT_BANKS = [
           "William B. Travis",
           "A cowboy riding a dinosaur",
           "Stephen F. Austin"
-        ]
+        ],
+        "explanation": "Sam Houston commanded the Texan army at San Jacinto; Travis had commanded regular troops at the Alamo."
       },
       {
         "id": "history-43",
@@ -1914,7 +2038,8 @@ window.DEFAULT_BANKS = [
           "It immediately secured formal recognition from Mexico",
           "Texas gained ownership of the Moon",
           "It restored the Constitution of 1824 throughout Mexico"
-        ]
+        ],
+        "explanation": "The victory established Texas's de facto independence, although Mexico did not formally recognize the Republic at that time."
       },
       {
         "id": "history-44",
@@ -1928,7 +2053,7 @@ window.DEFAULT_BANKS = [
           "The Treaty of Free Tacos",
           "Turtle Bayou Resolutions"
         ],
-        "explanation": "The treaties were signed in May 1836 after Santa Anna's capture. Mexico did not ratify them."
+        "explanation": "Santa Anna signed the public and secret Treaties of Velasco in May 1836 after his capture; Mexico did not ratify them."
       },
       {
         "id": "history-45",
@@ -1942,7 +2067,7 @@ window.DEFAULT_BANKS = [
           "Emperor of the Moon",
           "Anastasio Bustamante"
         ],
-        "explanation": "Santa Anna later became a centralist."
+        "explanation": "Santa Anna was then aligned with federalists, so the settlers supported him in 1832. He later adopted centralist policies."
       },
       {
         "id": "history-46",
@@ -1956,7 +2081,7 @@ window.DEFAULT_BANKS = [
           "A ban on cowboy karaoke",
           "The Constitution of 1824"
         ],
-        "explanation": "They defended federalism and criticized the authorities."
+        "explanation": "Settlers opposed centralist rule and the actions of Mexican commander John Davis Bradburn while expressing support for federalism."
       },
       {
         "id": "history-47",
@@ -1970,7 +2095,7 @@ window.DEFAULT_BANKS = [
           "His arrest for stealing a UFO",
           "His election as governor of Texas"
         ],
-        "explanation": "The declaration criticized his detention."
+        "explanation": "The declaration protested Austin's imprisonment after he carried Texans' requests to the Mexican government."
       },
       {
         "id": "history-48",
@@ -1984,7 +2109,7 @@ window.DEFAULT_BANKS = [
           "An invasion by giant armadillos",
           "A lack of troops to defend the border"
         ],
-        "explanation": "This was among the delegates' stated grievances."
+        "explanation": "The delegates accused the Mexican government of sending military forces against Texas and threatening inhabitants and property."
       }
     ]
   }
