@@ -18,3 +18,8 @@ Four individually authored choices per built-in question, shuffled at runtime; o
 
 ## Timed games
 Study Blitz and Speed Run use the same question banks. Each built-in multiple-choice item has one correct answer, one near miss, one humorous distractor and one plausible but incorrect choice. Scores are local to the device.
+
+## Math semester review
+- Fifty numbered worksheet-based review questions plus fifteen new skill drills. Diagrams and graphs are rendered as self-contained prompts or approximate trend-line guide points. No original worksheet images, handwritten answers, names, scores, or personal miss list in the current public bank.
+- Full math review follows source numbering; Math answer key opens worked explanations; Targeted skill drills practice the same concepts with different problems. Math works with the existing games.
+- Prior targeted-bank data is retained under Manage as an archive, and existing Science/History mastery stays on-device. Review seed links, if shared privately, are consumed in the browser and stripped from the URL. They do not send scores or question numbers to the server. Two consecutive correct answers clear a review item.
