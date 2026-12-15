@@ -11,6 +11,7 @@ for(const b of state.banks){const d=defaults.find(x=>x.id===b.id);if(!d)continue
 // Supply new explanations to existing saved banks without overwriting parent-authored text.
 for(const b of state.banks){const d=defaults.find(x=>x.id===b.id);if(!d)continue;for(const q of b.questions){const u=d.questions.find(x=>x.id===q.id);if(u&&u.q===q.q&&u.a===q.a&&!q.explanation)q.explanation=u.explanation;}}
 save();
+if(!state.mathTargetedInstalled){const d=defaults.find(b=>b.id==="math-targeted");if(d){if(!state.banks.some(b=>b.id===d.id))state.banks.push(structuredClone(d));for(const q of d.questions){if(!state.progress[q.id])state.progress[q.id]={hits:0,misses:1,streak:0};}state.mathTargetedInstalled=true;save();}}
 const esc=x=>String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function theme(b){document.body.dataset.theme=b?.id==="science"?"science":b?.id==="history"?"history":"home";}
 function explanation(q,value,timeout=false){return '<aside class="explanation-box"><div class="explanation-kicker">💡 LEARN FROM THIS</div>'+(timeout?'<p><strong>Time ran out.</strong></p>':value?'<p class="your-answer"><strong>Your answer:</strong> '+esc(value)+'</p>':'')+'<p class="right-answer"><strong>Correct answer:</strong> '+esc(q.a)+'</p><h3>Why this is correct</h3><p>'+esc(q.explanation||"No explanation has been added to this custom question yet. You can add one in Manage.")+'</p></aside>';}
