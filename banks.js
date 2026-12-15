@@ -2116,3 +2116,221 @@ window.DEFAULT_BANKS = [
 ];
 window.BANK_REVIEW_PATCHES = [{"id":"science-3","q":"What are two or more atoms bonded together called?","a":"Molecule"},{"id":"science-7","q":"Classify solid NaCl.","a":"Ionic compound"},{"id":"science-41","q":"A car moving right has 8000 N right, 6000 N left and equal vertical forces. What happens?","a":"Speeds up; net 2000 N right"},{"id":"science-46","q":"What is the net force in that example?","a":"0.7 N east"},{"id":"science-47","q":"How do you calculate average speed?","a":"Total distance ÷ total time"},{"id":"science-51","q":"525 km north in 1.25 h gives what velocity?","a":"420 km/h north"},{"id":"science-62","q":"A runner goes from 400 m to 800 m from minute 4 to 7. Approximate speed?","a":"133.3 m/min"},{"id":"science-73","q":"What are the four outer planets broadly called?","a":"Giant planets, rich in gases and/or ices"},{"id":"science-85","q":"Which planet is definitely within the Sun's habitable zone?","a":"Earth"},{"id":"science-86","q":"What makes Earth favorable to familiar life?","a":"Liquid water, suitable temperatures and protective atmosphere"},{"id":"science-96","q":"What can form where oceanic plates converge?","a":"Trench and volcanic island arc"},{"id":"history-8","q":"How did friars describe Spanish soldiers' treatment of Native Americans at missions in the review?","a":"Harshly"},{"id":"history-19","q":"Which side did Texans support in the Turtle Bayou Resolutions?","a":"Mexican federalists and the Constitution of 1824"},{"id":"history-21","q":"What event was described in the review as the final straw for many Texans?","a":"Arrest and imprisonment of Stephen F. Austin"},{"id":"history-44","q":"What agreements did Santa Anna sign after his defeat?","a":"Treaties of Velasco"}];
 window.FOUR_CHOICE_PATCHES = [{"id":"science-1","q":"What is a substance containing only one type of atom?","a":"Element","choices":["Element","Compound"]},{"id":"science-2","q":"What forms when different elements chemically combine?","a":"Compound","choices":["Compound","Element"]},{"id":"science-3","q":"What is a discrete group of two or more atoms bonded together called?","a":"Molecule","choices":["Molecule","Individual atom"]},{"id":"science-4","q":"Classify Cl₂, N₂, O₂ or O₃.","a":"Element and molecule","choices":["Element and molecule","Compound"]},{"id":"science-5","q":"Classify Ba and He as shown by their symbols.","a":"Element only","choices":["Element only","Compound and molecule"]},{"id":"science-6","q":"Classify HCl and NH.","a":"Compound and molecule","choices":["Compound and molecule","Element only"]},{"id":"science-7","q":"Classify solid NaCl.","a":"Ionic compound","choices":["Ionic compound","Element"]},{"id":"science-8","q":"How many different elements are in C₃H₈O?","a":"3","choices":["3","12"]},{"id":"science-9","q":"How many total atoms are in C₃H₈O?","a":"12","choices":["12","11"]},{"id":"science-10","q":"What are the atom counts in C₃H₈O?","a":"C=3, H=8, O=1","choices":["C=3, H=8, O=1","C=3, H=8, O=0"]},{"id":"science-11","q":"How many elements are in C₃H₈?","a":"2","choices":["2","11"]},{"id":"science-12","q":"How many atoms are in C₃H₈?","a":"11","choices":["11","8"]},{"id":"science-13","q":"What are the counts in NaH(CO₃)₄?","a":"Na=1, H=1, C=4, O=12","choices":["Na=1, H=1, C=4, O=12","Na=1, H=1, C=1, O=3"]},{"id":"science-14","q":"How many elements and atoms are in NaH(CO₃)₄?","a":"4 elements, 18 atoms","choices":["4 elements, 18 atoms","4 elements, 6 atoms"]},{"id":"science-15","q":"What are the counts in H₃(CO₂)₃?","a":"H=3, C=3, O=6","choices":["H=3, C=3, O=6","H=3, C=1, O=2"]},{"id":"science-16","q":"How many elements and atoms are in H₃(CO₂)₃?","a":"3 elements, 12 atoms","choices":["3 elements, 12 atoms","3 elements, 6 atoms"]},{"id":"science-17","q":"Which pair has the same total atom count?","a":"Mg(NO₃)₂ and Ca(ClO₃)₂","choices":["Mg(NO₃)₂ and Ca(ClO₃)₂","NH₄NO₂ and NaClO₃"]},{"id":"science-18","q":"How many atoms are in Mg(NO₃)₂?","a":"9","choices":["9","6"]},{"id":"science-19","q":"How many atoms are in NH₄NO₂?","a":"8","choices":["8","7"]},{"id":"science-20","q":"How many atoms are in NaClO₃?","a":"5","choices":["5","4"]},{"id":"science-21","q":"How many atoms are in Co(NO₃)₃?","a":"13","choices":["13","10"]},{"id":"science-22","q":"What are possible signs of a chemical reaction?","a":"Gas, precipitate, light, temperature, color or odor change","choices":["Gas, precipitate, light, temperature, color or odor change","Only a change in size"]},{"id":"science-23","q":"What is a precipitate?","a":"A solid formed from a solution","choices":["A solid formed from a solution","A gas escaping"]},{"id":"science-24","q":"Does bubbling alone always prove a chemical reaction?","a":"No, boiling also produces bubbles","choices":["No, boiling also produces bubbles","Yes"]},{"id":"science-25","q":"Which list contains five physical changes?","a":"Melting, freezing, boiling, cutting, crushing","choices":["Melting, freezing, boiling, cutting, crushing","Burning, rusting, cooking, rotting, tarnishing"]},{"id":"science-26","q":"What stays the same in a physical change?","a":"Chemical identity","choices":["Chemical identity","Shape in every case"]},{"id":"science-27","q":"What is an aqueous solution?","a":"A solution with water as solvent","choices":["A solution with water as solvent","A solution without water"]},{"id":"science-28","q":"In salt water, what is the solvent?","a":"Water","choices":["Water","Salt"]},{"id":"science-29","q":"In salt water, what is the solute?","a":"Salt","choices":["Salt","Water"]},{"id":"science-30","q":"What happens to concentration when some water evaporates but solute remains dissolved?","a":"Increases","choices":["Increases","Decreases"]},{"id":"science-31","q":"What happens when a solution is diluted with water?","a":"Concentration decreases","choices":["Concentration decreases","Concentration increases"]},{"id":"science-32","q":"Which three actions generally speed up tablet dissolution?","a":"Stirring, heating and crushing","choices":["Stirring, heating and crushing","Cooling, leaving still and using a whole tablet"]},{"id":"science-33","q":"Why does crushing a tablet speed dissolution?","a":"More exposed surface area","choices":["More exposed surface area","Less exposed surface area"]},{"id":"science-34","q":"What is the net force when forces are balanced?","a":"0 N","choices":["0 N","Always 10 N"]},{"id":"science-35","q":"Which forces change velocity?","a":"Unbalanced forces","choices":["Unbalanced forces","Balanced forces"]},{"id":"science-36","q":"A book rests on a table. Are the forces balanced?","a":"Yes","choices":["Yes","No"]},{"id":"science-37","q":"An object moves at constant speed in a straight line. What are its forces?","a":"Balanced","choices":["Balanced","Unbalanced"]},{"id":"science-38","q":"An object turns while maintaining speed. What are its forces?","a":"Unbalanced","choices":["Unbalanced","Balanced"]},{"id":"science-39","q":"Which Newton law describes inertia?","a":"First law of motion","choices":["First law of motion","Third law of motion"]},{"id":"science-40","q":"What makes a resting object start moving or a moving object change velocity?","a":"A nonzero net force","choices":["A nonzero net force","Zero net force"]},{"id":"science-41","q":"A race car moving left has 8000 N right, 6000 N left and equal vertical forces. What happens?","a":"Slows down; net 2000 N right","choices":["Slows down; net 2000 N right","Speeds up; net 2000 N left"]},{"id":"science-42","q":"60 N left and 20 N right give what net force?","a":"40 N left","choices":["40 N left","80 N right"]},{"id":"science-43","q":"50 N up and 25 N down give what net force?","a":"25 N up","choices":["25 N up","75 N down"]},{"id":"science-44","q":"Two people apply 30 N and 25 N in the same direction. Net force?","a":"55 N","choices":["55 N","5 N"]},{"id":"science-45","q":"An object at rest has 3.5 N east and 2.8 N west. What happens?","a":"Accelerates east","choices":["Accelerates east","Moves at constant speed east"]},{"id":"science-46","q":"An object has 3.5 N east and 2.8 N west. What is its net force?","a":"0.7 N east","choices":["0.7 N east","6.3 N west"]},{"id":"science-47","q":"How do you calculate average speed?","a":"Total distance ÷ total time","choices":["Total distance ÷ total time","Add all speeds regardless of time"]},{"id":"science-48","q":"How do speed and velocity differ?","a":"Velocity includes direction","choices":["Velocity includes direction","Speed includes direction but velocity does not"]},{"id":"science-49","q":"270 km at 60 km/h takes how long?","a":"4.5 h","choices":["4.5 h","3 h"]},{"id":"science-50","q":"What speed covers 270 km in 3 h?","a":"90 km/h","choices":["90 km/h","60 km/h"]},{"id":"science-51","q":"525 km north in 1.25 h gives what velocity?","a":"420 km/h north","choices":["420 km/h north","420 mph north"]},{"id":"science-52","q":"On a distance-time graph, what does the steepest rising segment show?","a":"Fastest speed","choices":["Fastest speed","No motion"]},{"id":"science-53","q":"What does a horizontal distance-time line show?","a":"No motion","choices":["No motion","Maximum speed"]},{"id":"science-54","q":"Compare slopes of 2 m/s and 0.5 m/s.","a":"2 m/s is steeper","choices":["2 m/s is steeper","0.5 m/s is steeper"]},{"id":"science-55","q":"A car covers 6 m in 3 s. Speed?","a":"2 m/s","choices":["2 m/s","18 m/s"]},{"id":"science-56","q":"A car stops from 3 to 8 s. Speed?","a":"0 m/s","choices":["0 m/s","5 m/s"]},{"id":"science-57","q":"A car moves from 6 m at 8 s to 8 m at 10 s. Speed?","a":"1 m/s","choices":["1 m/s","4 m/s"]},{"id":"science-58","q":"Which is faster: 6 m in 3 s or 2 m in 2 s?","a":"6 m in 3 s","choices":["6 m in 3 s","2 m in 2 s"]},{"id":"science-59","q":"Which graph points show 6 m in 3 s, a 5 s stop, then 2 m in 2 s?","a":"(0,0), (3,6), (8,6), (10,8)","choices":["(0,0), (3,6), (8,6), (10,8)","(0,0), (3,6), (5,0), (7,2)"]},{"id":"science-60","q":"A runner covers 400 m in 2 min. Speed?","a":"200 m/min","choices":["200 m/min","800 m/min"]},{"id":"science-61","q":"A runner stays at 400 m from minute 2 to 4. Speed?","a":"0 m/min","choices":["0 m/min","100 m/min"]},{"id":"science-62","q":"A runner goes from 400 m to 800 m from minute 4 to minute 7. What is the approximate average speed?","a":"133.3 m/min","choices":["133.3 m/min","500 m/min"]},{"id":"science-63","q":"What measures average particle kinetic energy?","a":"Temperature","choices":["Temperature","Mass"]},{"id":"science-64","q":"What is heat transfer by direct particle contact?","a":"Conduction","choices":["Conduction","Radiation"]},{"id":"science-65","q":"What is thermal energy transferred due to a temperature difference called?","a":"Heat","choices":["Heat","Temperature"]},{"id":"science-66","q":"What is heat transfer by moving liquid or gas?","a":"Convection","choices":["Convection","Conduction"]},{"id":"science-67","q":"Circulating water in a heated kettle is an example of what?","a":"Convection","choices":["Convection","Radiation only"]},{"id":"science-68","q":"Feeling warmth from a bonfire at a distance is mainly what?","a":"Radiation","choices":["Radiation","Conduction"]},{"id":"science-69","q":"What happens to average particle kinetic energy when temperature rises?","a":"Increases","choices":["Increases","Decreases"]},{"id":"science-70","q":"What happens to average particle kinetic energy when temperature falls?","a":"Decreases","choices":["Decreases","Increases"]},{"id":"science-71","q":"When ice cools juice, which direction does net heat flow?","a":"From juice to ice","choices":["From juice to ice","From ice to juice"]},{"id":"science-72","q":"When does net heat transfer between two objects stop?","a":"At equal temperatures","choices":["At equal temperatures","When the warmer object gets hotter"]},{"id":"science-73","q":"What material is common in the four outer planets?","a":"Gas, with substantial icy materials in Uranus and Neptune","choices":["Gas, with substantial icy materials in Uranus and Neptune","Solid rock only"]},{"id":"science-74","q":"What are the inner planets made primarily of?","a":"Rock and metal","choices":["Rock and metal","Gas only"]},{"id":"science-75","q":"What gas envelope surrounds a planet?","a":"Atmosphere","choices":["Atmosphere","Asteroid"]},{"id":"science-76","q":"What small rocky body often contains metal and orbits the Sun?","a":"Asteroid","choices":["Asteroid","Moon"]},{"id":"science-77","q":"What is Earth's second most abundant atmospheric gas?","a":"Oxygen","choices":["Oxygen","Nitrogen"]},{"id":"science-78","q":"What round Sun-orbiting body has not cleared its neighborhood?","a":"Dwarf planet","choices":["Dwarf planet","Planet"]},{"id":"science-79","q":"What is Earth's most abundant atmospheric gas?","a":"Nitrogen","choices":["Nitrogen","Oxygen"]},{"id":"science-80","q":"What keeps planets in orbit around the Sun?","a":"Gravity","choices":["Gravity","Magnetism alone"]},{"id":"science-81","q":"What icy body can develop a tail near the Sun?","a":"Comet","choices":["Comet","Asteroid made only of metal"]},{"id":"science-82","q":"What round Sun-orbiting body has cleared its orbital neighborhood?","a":"Planet","choices":["Planet","Dwarf planet"]},{"id":"science-83","q":"What is a natural satellite of a planet?","a":"Moon","choices":["Moon","Star"]},{"id":"science-84","q":"What star is at the center of our solar system?","a":"Sun","choices":["Sun","Polaris"]},{"id":"science-85","q":"Which planet is comfortably within the Sun's habitable zone and known to support life?","a":"Earth","choices":["Earth","Neptune"]},{"id":"science-86","q":"What makes Earth favorable to familiar complex life?","a":"Liquid water, suitable temperatures and a protective oxygen-containing atmosphere","choices":["Liquid water, suitable temperatures and a protective oxygen-containing atmosphere","Distance from the Sun alone"]},{"id":"science-87","q":"What boundary is shown by → ←?","a":"Convergent","choices":["Convergent","Divergent"]},{"id":"science-88","q":"What boundary is shown by ← →?","a":"Divergent","choices":["Divergent","Convergent"]},{"id":"science-89","q":"What boundary has plates sliding past each other?","a":"Transform","choices":["Transform","Convergent"]},{"id":"science-90","q":"Matching fossils, coastlines and mountains on separated continents support which theory?","a":"Continental drift","choices":["Continental drift","Superposition"]},{"id":"science-91","q":"Layers A, B, C, D are listed top to bottom. Which is oldest if undisturbed?","a":"D","choices":["D","A"]},{"id":"science-92","q":"Which is the order youngest to oldest for layers A to D, top to bottom?","a":"A, B, C, D","choices":["A, B, C, D","D, C, B, A"]},{"id":"science-93","q":"Which features form from tectonic movement?","a":"Island arcs, ridges, rifts, mountains, faults, trenches and volcanoes","choices":["Island arcs, ridges, rifts, mountains, faults, trenches and volcanoes","Hurricanes, tornadoes and blizzards"]},{"id":"science-94","q":"Which event can be caused by tectonic movement?","a":"Earthquake","choices":["Earthquake","Typhoon"]},{"id":"science-95","q":"What commonly forms where oceanic plates diverge?","a":"Mid-ocean ridge","choices":["Mid-ocean ridge","Hurricane"]},{"id":"science-96","q":"What can form where one oceanic plate subducts beneath another?","a":"Trench and volcanic island arc","choices":["Trench and volcanic island arc","Blizzard"]},{"id":"science-97","q":"How many atoms of each element are in C₃H₈?","a":"3 carbon, 8 hydrogen","choices":["3 carbon, 8 hydrogen","8 carbon, 3 hydrogen"]},{"id":"science-98","q":"How many atoms are in Ca(ClO₃)₂?","a":"9","choices":["9","6"]},{"id":"science-99","q":"How are speed and velocity alike?","a":"Both describe how fast an object moves","choices":["Both describe how fast an object moves","Both always specify direction"]},{"id":"science-100","q":"Which part of the review distance-time graph is slow but moving?","a":"10–30 seconds","choices":["10–30 seconds","30–50 seconds"]},{"id":"science-101","q":"Which interval on the review graph is fastest?","a":"50–60 seconds","choices":["50–60 seconds","30–50 seconds"]},{"id":"science-102","q":"Which planets does NASA's broad school-level habitable-zone example include?","a":"Venus, Earth and Mars","choices":["Venus, Earth and Mars","Mercury, Jupiter and Saturn"]},{"id":"history-1","q":"Which geography theme studies how people adapt to their surroundings?","a":"Human-environment interaction","choices":["Human-environment interaction","Location"]},{"id":"history-2","q":"Which Texas region has vast plains, high winds and the Ogallala Aquifer?","a":"Great Plains","choices":["Great Plains","Gulf Coastal Plains"]},{"id":"history-3","q":"Where did many major Texas cities develop?","a":"Near rivers or coasts","choices":["Near rivers or coasts","Only in deserts"]},{"id":"history-4","q":"Why was the buffalo important to Plains peoples?","a":"Food, shelter, clothing and tools","choices":["Food, shelter, clothing and tools","Only transportation"]},{"id":"history-5","q":"What lifestyle did many Apache and Comanche groups share?","a":"Nomadic","choices":["Nomadic","Entirely urban"]},{"id":"history-6","q":"What major food source did Plains Apache and Comanche hunt?","a":"Buffalo","choices":["Buffalo","Whales"]},{"id":"history-7","q":"Why did Texas Indigenous cultures differ?","a":"Different climates, landforms and resources","choices":["Different climates, landforms and resources","All regions had identical resources"]},{"id":"history-8","q":"How did friars describe Spanish soldiers' treatment of Native Americans at missions in the review?","a":"Harshly","choices":["Harshly","Always fairly"]},{"id":"history-9","q":"What event began the Mexican National Era?","a":"Mexico gained independence from Spain in 1821","choices":["Mexico gained independence from Spain in 1821","Texas annexation in 1845"]},{"id":"history-10","q":"What did the Fredonian Rebellion, Mier y Terán Report, 1830 law, Austin arrest and Turtle Bayou Resolutions lead toward?","a":"Texas Revolution","choices":["Texas Revolution","American Revolution"]},{"id":"history-11","q":"Which report influenced the Law of April 6, 1830?","a":"Mier y Terán Report","choices":["Mier y Terán Report","Travis letter"]},{"id":"history-12","q":"What was the Edwards brothers' attempt at independence near Nacogdoches called?","a":"Fredonian Rebellion","choices":["Fredonian Rebellion","Battle of San Jacinto"]},{"id":"history-13","q":"Which immigration restriction was part of the Law of April 6, 1830?","a":"Restricted immigration from the United States","choices":["Restricted immigration from the United States","Encouraged unlimited US immigration"]},{"id":"history-14","q":"What did the 1830 law do about Mexican troops?","a":"Increased military presence","choices":["Increased military presence","Removed all troops"]},{"id":"history-15","q":"What trade measure did the 1830 law impose?","a":"Tariffs on imported goods","choices":["Tariffs on imported goods","Eliminated all tariffs"]},{"id":"history-16","q":"What restriction on slavery did the 1830 law impose?","a":"Restricted further importation of enslaved people","choices":["Restricted further importation of enslaved people","Required all settlers to buy enslaved people"]},{"id":"history-17","q":"What was the main purpose of the Law of April 6, 1830?","a":"Limit US immigration and strengthen Mexican control","choices":["Limit US immigration and strengthen Mexican control","Establish Texas independence"]},{"id":"history-18","q":"Why did many Texans favor the Mexican Constitution of 1824?","a":"Federal system with more state and local authority","choices":["Federal system with more state and local authority","Centralized dictatorship"]},{"id":"history-19","q":"Which side did Texans support in the Turtle Bayou Resolutions?","a":"Mexican federalists and the Constitution of 1824","choices":["Mexican federalists and the Constitution of 1824","Centralist dictatorship"]},{"id":"history-20","q":"Were the Turtle Bayou Resolutions a declaration of Texas independence?","a":"No, they professed support for Mexican federalism","choices":["No, they professed support for Mexican federalism","Yes"]},{"id":"history-21","q":"What event was described in the review as the final straw for many Texans?","a":"Arrest and imprisonment of Stephen F. Austin","choices":["Arrest and imprisonment of Stephen F. Austin","Mexico's independence from Spain"]},{"id":"history-22","q":"Who abandoned the federal Constitution of 1824 in favor of centralism?","a":"Antonio López de Santa Anna","choices":["Antonio López de Santa Anna","George Childress"]},{"id":"history-23","q":"Denial of rights, representation and fair trials helped lead to what?","a":"Texas Declaration of Independence","choices":["Texas Declaration of Independence","The Ogallala Aquifer"]},{"id":"history-24","q":"What conflict over a cannon marked the first battle of the Texas Revolution?","a":"Battle of Gonzales","choices":["Battle of Gonzales","Battle of San Jacinto"]},{"id":"history-25","q":"Who wrote the famous Victory or Death letter?","a":"William B. Travis","choices":["William B. Travis","Sam Houston"]},{"id":"history-26","q":"Which famous appeal asked Texans and Americans for help at the Alamo?","a":"Travis's Victory or Death letter","choices":["Travis's Victory or Death letter","Mier y Terán Report"]},{"id":"history-27","q":"Who originally commanded the Alamo before Travis and Bowie shared command?","a":"James C. Neill","choices":["James C. Neill","Lorenzo de Zavala"]},{"id":"history-28","q":"Who agreed to share command of the Alamo?","a":"William B. Travis and James Bowie","choices":["William B. Travis and James Bowie","Sam Houston and George Childress"]},{"id":"history-29","q":"Why was the Alamo a turning point?","a":"The defenders' sacrifice inspired others to fight","choices":["The defenders' sacrifice inspired others to fight","It immediately ended the Revolution"]},{"id":"history-30","q":"Who was vice president of the ad interim Texas government?","a":"Lorenzo de Zavala","choices":["Lorenzo de Zavala","Stephen F. Austin"]},{"id":"history-31","q":"Who drafted most of the Texas Declaration of Independence?","a":"George Childress","choices":["George Childress","James Bowie"]},{"id":"history-32","q":"Where was the Texas Declaration adopted?","a":"Washington-on-the-Brazos","choices":["Washington-on-the-Brazos","Gonzales"]},{"id":"history-33","q":"When did Texas declare independence?","a":"March 2, 1836","choices":["March 2, 1836","April 6, 1830"]},{"id":"history-34","q":"Which form of government did the declaration criticize?","a":"Centralized military dictatorship","choices":["Centralized military dictatorship","Federalism under the 1824 Constitution"]},{"id":"history-35","q":"Which rights-related grievances appeared in the declaration?","a":"Lack of jury trial, representation and religious liberty","choices":["Lack of jury trial, representation and religious liberty","Too many fair trials"]},{"id":"history-36","q":"Which additional grievance concerned education?","a":"Failure to establish public education","choices":["Failure to establish public education","Too many public schools"]},{"id":"history-37","q":"Which grievance concerned weapons and military power?","a":"Attempts to disarm citizens and military oppression","choices":["Attempts to disarm citizens and military oppression","A lack of Mexican soldiers"]},{"id":"history-38","q":"Which other grievance concerned Texas government?","a":"Denial of separate statehood and petition rights","choices":["Denial of separate statehood and petition rights","Texas had too much representation"]},{"id":"history-39","q":"What event involved the execution of Fannin and other Texan prisoners despite Urrea's objections?","a":"Goliad Massacre","choices":["Goliad Massacre","Turtle Bayou Resolutions"]},{"id":"history-40","q":"What decisive battle ended the Texas Revolution?","a":"Battle of San Jacinto","choices":["Battle of San Jacinto","Battle of Gonzales"]},{"id":"history-41","q":"Which Mexican general was captured after San Jacinto?","a":"Antonio López de Santa Anna","choices":["Antonio López de Santa Anna","James C. Neill"]},{"id":"history-42","q":"Who commanded the victorious Texan army at San Jacinto?","a":"Sam Houston","choices":["Sam Houston","George Childress"]},{"id":"history-43","q":"Why was San Jacinto significant?","a":"It secured Texas's de facto independence","choices":["It secured Texas's de facto independence","It restored Spanish rule"]},{"id":"history-44","q":"What agreements did Santa Anna sign after his defeat?","a":"Treaties of Velasco","choices":["Treaties of Velasco","Turtle Bayou Resolutions"]},{"id":"history-45","q":"Whom did the Turtle Bayou settlers support in 1832 when he championed federalism?","a":"Santa Anna","choices":["Santa Anna","Anastasio Bustamante"]},{"id":"history-46","q":"What did the settlers oppose at Turtle Bayou?","a":"Centralist rule and Bradburn's actions","choices":["Centralist rule and Bradburn's actions","The Constitution of 1824"]},{"id":"history-47","q":"What did the declaration complain about regarding Austin?","a":"His imprisonment after presenting petitions","choices":["His imprisonment after presenting petitions","His election as US president"]},{"id":"history-48","q":"What did the declaration allege about Mexico's military actions?","a":"Invasion and threats to Texans' homes","choices":["Invasion and threats to Texans' homes","Complete withdrawal from Texas"]}];
+
+window.DEFAULT_BANKS.push({
+  "id": "math-targeted",
+  "title": "Math • Targeted missed-question practice",
+  "archived": false,
+  "questions": [
+    {
+      "id": "math-targeted-8",
+      "topic": "Slope",
+      "source": "8",
+      "q": "Find the slope between (−7,7) and (−4,3).",
+      "a": "−4/3",
+      "choices": [
+        "−4/3",
+        "4/3",
+        "−3/4",
+        "3/4"
+      ],
+      "explanation": "Subtract y-values: 3−7=−4. Subtract x-values in the same order: −4−(−7)=3. Divide −4 by 3."
+    },
+    {
+      "id": "math-targeted-17",
+      "topic": "Venn diagrams",
+      "source": "17",
+      "q": "61 students are in band, 35 in math club, and 24 in both. How many are in band only, both, and math only?",
+      "a": "37, 24, 11",
+      "choices": [
+        "37, 24, 11",
+        "61, 24, 35",
+        "37, 24, 35",
+        "61, 24, 11"
+      ],
+      "explanation": "Subtract the overlap from each total: 61−24=37 and 35−24=11. The overlap stays 24."
+    },
+    {
+      "id": "math-targeted-18",
+      "topic": "Scientific notation",
+      "source": "18",
+      "q": "Write 0.000072 in scientific notation.",
+      "a": "7.2 × 10⁻⁵",
+      "choices": [
+        "7.2 × 10⁻⁵",
+        "7.2⁻⁵",
+        "7.2 × 10⁵",
+        "72 × 10⁻⁵"
+      ],
+      "explanation": "Move the decimal five places right to get 7.2. The original is smaller than 1, so use a negative exponent on 10."
+    },
+    {
+      "id": "math-targeted-19",
+      "topic": "Number conversions",
+      "source": "19",
+      "q": "Order −5.9, −23/4, 58%, and 5.78 from least to greatest.",
+      "a": "−5.9, −23/4, 58%, 5.78",
+      "choices": [
+        "−5.9, −23/4, 58%, 5.78",
+        "−23/4, −5.9, 58%, 5.78",
+        "−5.9, −23/4, 5.78, 58%",
+        "58%, 5.78, −5.9, −23/4"
+      ],
+      "explanation": "−23/4=−5.75 and 58%=0.58. More negative numbers are smaller."
+    },
+    {
+      "id": "math-targeted-20",
+      "topic": "Functions",
+      "source": "20",
+      "q": "Is the mapping −1→1, 0→4, 2→7, 3→7 a function?",
+      "a": "Yes; each input has one output",
+      "choices": [
+        "Yes; each input has one output",
+        "No; two inputs share 7",
+        "No; outputs must be positive",
+        "No; inputs must be consecutive"
+      ],
+      "explanation": "Two different inputs may share an output. Only one input having multiple outputs violates the function rule."
+    },
+    {
+      "id": "math-targeted-25",
+      "topic": "Scatterplots",
+      "source": "25",
+      "q": "A trend line passes through (20,30) and (40,20), where x is work hours and y is recreation hours. Predict work hours at 10 recreation hours.",
+      "a": "60",
+      "choices": [
+        "60",
+        "10",
+        "40",
+        "80"
+      ],
+      "explanation": "Every 20 additional work hours reduces recreation by 10. Extend from (40,20) to (60,10). This is a practice reconstruction."
+    },
+    {
+      "id": "math-targeted-30",
+      "topic": "Geometry",
+      "source": "30",
+      "q": "A rectangle has width y and length y+3. Find its area.",
+      "a": "y(y+3)",
+      "choices": [
+        "y(y+3)",
+        "2y+2(y+3)",
+        "y+y+3",
+        "3y"
+      ],
+      "explanation": "Area multiplies length and width. Adding all four sides gives perimeter instead."
+    },
+    {
+      "id": "math-targeted-33",
+      "topic": "Percent",
+      "source": "33",
+      "q": "270 yearbook photos and 180 newspaper photos were taken. What proportion finds the yearbook percentage p?",
+      "a": "p/100 = 270/450",
+      "choices": [
+        "p/100 = 270/450",
+        "p/100 = 180/450",
+        "p/100 = 270/180",
+        "p/100 = 450/270"
+      ],
+      "explanation": "Use the requested part, 270, divided by the total, 450. The result is 60%."
+    },
+    {
+      "id": "math-targeted-34",
+      "topic": "Functions",
+      "source": "34",
+      "q": "Which relation is NOT a function?",
+      "a": "(3,1), (3,4), (5,2)",
+      "choices": [
+        "(3,1), (3,4), (5,2)",
+        "(1,−2), (2,−2), (3,−2)",
+        "(1,2), (2,3), (3,4)",
+        "(0,0), (1,1), (2,2)"
+      ],
+      "explanation": "Input 3 has two different outputs. Repeated outputs alone are allowed."
+    },
+    {
+      "id": "math-targeted-36",
+      "topic": "Equations",
+      "source": "36",
+      "q": "If t=6f+9, solve for f.",
+      "a": "f=(t−9)/6",
+      "choices": [
+        "f=(t−9)/6",
+        "f=t/6−9",
+        "f=(t+9)/6",
+        "f=6t−9"
+      ],
+      "explanation": "Subtract 9 from both sides first, then divide the entire result by 6."
+    },
+    {
+      "id": "math-targeted-39",
+      "topic": "Proportions",
+      "source": "39",
+      "q": "A recipe uses 6 units of mix for 5.5 cups of water. Which proportion finds water w for 10 units of mix?",
+      "a": "6/5.5 = 10/w",
+      "choices": [
+        "6/5.5 = 10/w",
+        "6/10 = w/5.5",
+        "5.5/6 = 10/w",
+        "6/5.5 = w/10"
+      ],
+      "explanation": "Keep mix over water on both sides. Cross multiply: 6w=55."
+    },
+    {
+      "id": "math-targeted-41",
+      "topic": "Geometry",
+      "source": "41",
+      "q": "Each side of a rectangle increases by 2 units. How much does its perimeter increase?",
+      "a": "8 units",
+      "choices": [
+        "8 units",
+        "4 units",
+        "2 units",
+        "16 units"
+      ],
+      "explanation": "There are four sides, each increasing by 2. Total increase is 4×2=8."
+    },
+    {
+      "id": "math-targeted-43",
+      "topic": "Slope",
+      "source": "43",
+      "q": "A line has slope −1/4 and crosses the y-axis at −1.5. Which equation describes it?",
+      "a": "y=−x/4−1.5",
+      "choices": [
+        "y=−x/4−1.5",
+        "y=−4x−1.5",
+        "y=−x/4+1.5",
+        "y=−1.5x−1/4"
+      ],
+      "explanation": "In y=mx+b, m is slope and b is the y-intercept. Both are needed."
+    },
+    {
+      "id": "math-targeted-47",
+      "topic": "Rates",
+      "source": "47",
+      "q": "A reader reads 90 words in 65 seconds. At the same rate, how many words in 125 seconds?",
+      "a": "About 173",
+      "choices": [
+        "About 173",
+        "About 90",
+        "About 58",
+        "About 125"
+      ],
+      "explanation": "Find words per second: 90/65. Multiply by 125 to get about 173."
+    },
+    {
+      "id": "math-targeted-50",
+      "topic": "MAD",
+      "source": "50",
+      "q": "The mean of 82, 94, 85, 90, 86 is 87.4. Find the mean absolute deviation.",
+      "a": "3.68",
+      "choices": [
+        "3.68",
+        "87.4",
+        "18.4",
+        "0"
+      ],
+      "explanation": "Distances from the mean are 5.4, 6.6, 2.4, 2.6, 1.4. Add to get 18.4 and divide by 5."
+    }
+  ]
+});
